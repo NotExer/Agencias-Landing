@@ -84,6 +84,154 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Cómo planear la compra de diciembre",
     },
   },
+  "bono-de-dotacion-colombia": {
+    updatedISO: "2026-12-05",
+    updatedLabel: "5 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "Sí es legal entregar la dotación con bonos si el bono es intransferible, no tiene valor en dinero, no es negociable y solo sirve para calzado y vestido de labor (Concepto 23920 de 2025 del Ministerio del Trabajo).",
+      "Tiene derecho quien gana hasta dos salarios mínimos y lleva más de tres meses en la empresa en la fecha de entrega (artículo 230 del CST).",
+      "Se entregan tres bonos al año: 30 de abril, 31 de agosto y 20 de diciembre (artículo 232).",
+      "La ley no fija un valor: el bono debe alcanzar para un par de zapatos y un vestido de labor apropiados para el cargo.",
+      "El bono no cubre los EPP, que se entregan aparte y sin costo para el trabajador.",
+    ],
+    faqs: [
+      {
+        question: "¿Es legal pagar la dotación con un bono?",
+        answer:
+          "Sí, si el bono es intransferible, no representa dinero, no es negociable y solo sirve para comprar calzado y vestido de labor. Así lo explicó el Ministerio del Trabajo en el Concepto 23920 del 15 de mayo de 2025. Lo que está prohibido es pagar la dotación en efectivo (artículo 234 del CST).",
+      },
+      {
+        question: "¿Cuántos bonos de dotación se dan al año?",
+        answer:
+          "Tres, uno por cada fecha de entrega del artículo 232 del CST: 30 de abril, 31 de agosto y 20 de diciembre.",
+      },
+      {
+        question: "¿De cuánto es el bono de dotación en 2026?",
+        answer:
+          "La ley no fija un monto. El bono debe alcanzar para un par de zapatos y un vestido de labor apropiados para el trabajo de la persona. Lo práctico es cotizar lo que necesita cada cargo y fijar el valor con esa cotización.",
+      },
+      {
+        question: "¿Se puede dar la dotación en una tarjeta de regalo de un supermercado?",
+        answer:
+          "No es recomendable. Si la tarjeta permite comprar cualquier cosa, funciona como dinero y deja de cumplir la condición de servir solo para calzado y vestido de labor.",
+      },
+      {
+        question: "¿El bono de dotación incluye las botas de seguridad?",
+        answer:
+          "No. Las botas de seguridad, cuando el riesgo las exige, son elementos de protección personal. El empleador debe entregarlos sin costo y aparte de la dotación (Decreto 1072 de 2015, artículo 2.2.4.6.24, parágrafo 1).",
+      },
+      {
+        question: "¿Qué pasa si no entrego el bono a tiempo?",
+        answer:
+          "Es un incumplimiento de la obligación de dotación. Si el trabajador reclama, la empresa debe probar que entregó, con el registro firmado del bono y el reporte de redención.",
+      },
+    ],
+    cta: {
+      heading: "¿Prefieres entregar la dotación física?",
+      text: "Envíanos los cargos, las cantidades y las tallas. Te cotizamos uniformes y calzado de dotación fabricados en Envigado, con bordado o estampado si lo necesitas.",
+      whatsappMessage: "Hola, quiero cotizar la dotación física para reemplazar el bono de dotación de mi empresa.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/articulos-del-blog/ley-dotacion-colombia-quien-tiene-derecho-fechas-entrega/",
+      secondaryLabel: "Ley de dotación: quién tiene derecho y fechas",
+    },
+  },
+  "gestion-de-dotacion-empresa": {
+    updatedISO: "2026-12-05",
+    updatedLabel: "5 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "La gestión de dotación es el proceso para definir, comprar, entregar, registrar y reponer uniformes, calzado y EPP por cargo.",
+      "Se hace en 8 pasos: separar dotación de ley y EPP, ficha por cargo, tallas, calendario de pedidos, cotización, recepción, acta firmada y reposición de EPP.",
+      "Las entregas de ley son el 30 de abril, el 31 de agosto y el 20 de diciembre; con prendas personalizadas de hasta 45 días, los pedidos van antes del 16 de marzo, el 17 de julio y el 5 de noviembre.",
+      "La empresa debe poder probar cada entrega con un acta firmada.",
+    ],
+    faqs: [
+      {
+        question: "¿Qué es la gestión de dotación?",
+        answer:
+          "Es el proceso con el que una empresa define qué uniformes, calzado y EPP necesita cada cargo, los compra, los entrega en las fechas de ley, registra cada entrega y repone los EPP cuando se desgastan.",
+      },
+      {
+        question: "¿Quién es responsable de la dotación en una empresa?",
+        answer:
+          "El empleador. En la práctica, talento humano lleva la lista de beneficiarios, SST define los EPP, compras cotiza y hace el pedido, y los jefes de área recogen tallas y entregan. Conviene un responsable del proceso completo.",
+      },
+      {
+        question: "¿Con cuánto tiempo se debe pedir la dotación?",
+        answer:
+          "Las prendas de línea pueden entregarse de inmediato según el inventario. Las especiales o con bordado tardan hasta 45 días calendario, así que el pedido debe hacerse antes del 16 de marzo, el 17 de julio y el 5 de noviembre para las entregas de abril, agosto y diciembre.",
+      },
+      {
+        question: "¿Cómo se demuestra que se entregó la dotación?",
+        answer:
+          "Con un acta o formato de entrega firmado por el trabajador, con fecha, prendas, calzado y tallas. Según el Concepto 23594 de 2026 del Ministerio del Trabajo, si el trabajador niega haberla recibido, la empresa debe probar la entrega.",
+      },
+      {
+        question: "¿Los EPP se entregan en las mismas fechas que la dotación?",
+        answer:
+          "No. Los EPP se entregan cuando el trabajador empieza a estar expuesto al riesgo y se reponen por desgaste o daño. La dotación de ley tiene tres fechas fijas al año.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza toda la dotación en una sola solicitud",
+      text: "Envíanos los cargos, las cantidades, las tallas y las sedes. Te cotizamos uniformes, calzado y EPP juntos y te decimos qué llega a tiempo para la próxima entrega.",
+      whatsappMessage: "Hola, quiero cotizar la dotación de mi empresa por cargo y sede.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/articulos-del-blog/acta-entrega-dotacion-epp-empresa/",
+      secondaryLabel: "Formato de acta de entrega",
+    },
+  },
+  "dotacion-de-calzado-industrial": {
+    updatedISO: "2026-12-05",
+    updatedLabel: "5 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "Calzado de labor (dotación de ley): un par tres veces al año (30 de abril, 31 de agosto y 20 de diciembre) para quien gana hasta dos salarios mínimos y lleva más de tres meses (artículos 230 y 232 del CST).",
+      "Calzado de seguridad (EPP): para todo trabajador expuesto a un riesgo en los pies, sin importar el salario y sin costo (Decreto 1072 de 2015). Se repone por desgaste o daño.",
+      "Se elige según el riesgo: puntera para caída de objetos, bota dieléctrica sin metal para riesgo eléctrico, plantilla antiperforación para objetos punzantes y PVC impermeable para agua y alimentos.",
+    ],
+    faqs: [
+      {
+        question: "¿Qué es la dotación de calzado industrial?",
+        answer:
+          "Es el calzado que la empresa entrega a sus trabajadores para su labor. Incluye el calzado de labor de la dotación de ley, tres veces al año, y el calzado de seguridad que exige el riesgo del cargo, que es un elemento de protección personal.",
+      },
+      {
+        question: "¿Las botas de seguridad son dotación o EPP?",
+        answer:
+          "Son elementos de protección personal cuando el cargo tiene un riesgo para los pies. El empleador debe entregarlas sin costo a todos los trabajadores expuestos, sin importar el salario (Decreto 1072 de 2015, artículo 2.2.4.6.24, parágrafo 1).",
+      },
+      {
+        question: "¿Cada cuánto se cambian las botas de seguridad?",
+        answer:
+          "La ley no fija una fecha. Se cambian cuando se desgastan o se dañan: suela gastada o despegada, puntera expuesta o deformada, cortes, perforaciones o pérdida de impermeabilidad. Revisa también la vida útil que indica el fabricante.",
+      },
+      {
+        question: "¿Qué bota se usa para riesgo eléctrico?",
+        answer:
+          "Una bota dieléctrica sin partes metálicas, con puntera no metálica. Una bota con puntera de acero no es adecuada para ese riesgo.",
+      },
+      {
+        question: "¿Se puede descontar el calzado de seguridad del salario?",
+        answer:
+          "No. Los elementos de protección personal se suministran sin ningún costo para el trabajador.",
+      },
+      {
+        question: "¿Qué calzado de dotación sirve para cargos de oficina o aseo?",
+        answer:
+          "Para cargos sin riesgo mecánico suelen bastar tenis, mocasines, valetas o zapatos tipo crocs, cómodos para jornadas largas y fáciles de limpiar.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza el calzado por cargo",
+      text: "Envíanos los cargos, el tipo de calzado y las tallas. Te cotizamos botas de seguridad y calzado de dotación en una sola solicitud.",
+      whatsappMessage: "Hola, quiero cotizar calzado de seguridad y calzado de dotación para mi empresa.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/categoria/calzado-de-trabajo/",
+      secondaryLabel: "Ver calzado de trabajo y seguridad",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {

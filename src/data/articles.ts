@@ -145,6 +145,9 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "como-crear-matriz-reposicion-epp-por-cargo-consumo": "epp",
   "dotacion-para-brigada-de-emergencias": "epp",
   "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": "hospitalaria",
+  "bono-de-dotacion-colombia": "compras",
+  "gestion-de-dotacion-empresa": "multisede",
+  "dotacion-de-calzado-industrial": "calzado",
 };
 
 /** Contextual link from a guide to the commercial page of its topic cluster. */
@@ -194,6 +197,7 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
 };
 
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
+  "dotacion-de-calzado-industrial": [product("Bota Inyectada p/p Ref: Gazella / 100% Libre de Metal"), product("Bota Workman Super Safety P/Seg + Plantilla en Acero"), { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }],
   "casco-de-seguridad-guia-compra": [product("Casco Dieléctrico"), product("Casco Ref. 1300E"), category("Elementos de protección personal", "epp")],
   "guantes-de-seguridad-guia-compra": [product("Guantes en Cuero Tipo Ingeniero"), product("Guantex Multiflex Steelpro"), category("Elementos de protección personal", "epp")],
   "protector-auditivo-guia-compra": [product("Tapón Auditivo Reutilizable"), product("Tapón para Oídos Desechable sin Cordón"), category("Elementos de protección personal", "epp")],
@@ -210,7 +214,10 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
 };
 
 const RELATED_ARTICLES: Record<string, string[]> = {
-  [LEY_DOTACION_SLUG]: [DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "checklist-dotacion-nuevos-ingresos-empresa", "cada-cuanto-renovar-uniformes-calzado-epp-empresa"],
+  [LEY_DOTACION_SLUG]: [DOTACION_DICIEMBRE_SLUG, "bono-de-dotacion-colombia", "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
+  "bono-de-dotacion-colombia": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
+  "gestion-de-dotacion-empresa": [LEY_DOTACION_SLUG, "acta-entrega-dotacion-epp-empresa", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "politica-interna-dotacion-reposicion-empresas-multisede"],
+  "dotacion-de-calzado-industrial": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "botas-de-seguridad-para-mujer", LEY_DOTACION_SLUG, "cada-cuanto-renovar-uniformes-calzado-epp-empresa"],
   [DOTACION_DICIEMBRE_SLUG]: [LEY_DOTACION_SLUG, "acta-entrega-dotacion-epp-empresa", "como-cotizar-dotaciones-empresariales-sin-errores"],
   "acta-entrega-dotacion-epp-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "checklist-dotacion-nuevos-ingresos-empresa", "control-dotacion-contratistas-personal-temporal"],
   "cada-cuanto-renovar-uniformes-calzado-epp-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "como-crear-matriz-reposicion-epp-por-cargo-consumo", "politica-interna-dotacion-reposicion-empresas-multisede"],

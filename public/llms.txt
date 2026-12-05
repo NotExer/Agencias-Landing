@@ -26,6 +26,14 @@ Cada producto tiene su propia ficha en `/producto/[nombre]` con descripción, es
 ### Catálogo
 - [Catálogo completo](https://agenciasnacionales.com/producto/): Todos los productos disponibles, con buscador y filtros por categoría.
 
+### Guías sobre dotación
+- [Ley de dotación en Colombia](https://agenciasnacionales.com/articulos-del-blog/ley-dotacion-colombia-quien-tiene-derecho-fechas-entrega/): Quién tiene derecho, fechas de entrega (30 de abril, 31 de agosto y 20 de diciembre) y prohibición de pagarla en dinero.
+- [Bono de dotación en Colombia](https://agenciasnacionales.com/articulos-del-blog/bono-de-dotacion-colombia/): Cuándo es legal entregar la dotación con bonos, cuántos se entregan al año y cómo probar la entrega.
+- [Gestión de dotación paso a paso](https://agenciasnacionales.com/articulos-del-blog/gestion-de-dotacion-empresa/): Ficha por cargo, tallas, calendario de pedidos, acta de entrega, reposición de EPP e indicadores.
+- [Dotación de calzado industrial](https://agenciasnacionales.com/articulos-del-blog/dotacion-de-calzado-industrial/): Diferencia entre calzado de labor y calzado de seguridad, qué bota entregar según el riesgo y cada cuánto.
+- [Acta de entrega de dotación y EPP](https://agenciasnacionales.com/articulos-del-blog/acta-entrega-dotacion-epp-empresa/): Qué debe incluir el formato de entrega para evitar reclamos.
+- [Dotación de diciembre](https://agenciasnacionales.com/articulos-del-blog/planear-compra-dotacion-diciembre/): Cómo planear la compra para llegar al 20 de diciembre.
+
 ### Recursos
 - [Nosotros](https://agenciasnacionales.com/nosotros/): Historia, misión y valores de la empresa.
 - [Preguntas Frecuentes](https://agenciasnacionales.com/faq/): Uniformes personalizados, proceso de cotización y pedido, EPP y calzado de seguridad.
