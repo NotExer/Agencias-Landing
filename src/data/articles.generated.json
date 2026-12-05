@@ -11323,5 +11323,688 @@
         "text": "Plazos y condiciones comerciales de Agencias Nacionales, octubre de 2026."
       }
     ]
+  },
+  {
+    "slug": "bono-de-dotacion-colombia",
+    "title": "Bono de dotación en Colombia: cuándo es legal y cómo entregarlo",
+    "description": "El bono de dotación es legal si es intransferible, no se cambia por dinero y solo sirve para calzado y vestido de labor. Quién tiene derecho, fechas y cómo probar la entrega.",
+    "excerpt": "Sí, la dotación se puede entregar con un bono, pero solo si el bono es intransferible, no se puede cambiar por dinero y únicamente sirve para comprar calzado y vestido de labor.",
+    "date": "5 dic 2026",
+    "dateISO": "2026-12-05",
+    "tag": "Tips",
+    "author": "Agencias Nacionales",
+    "image": "bono-de-dotacion-colombia.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Sí, en Colombia la dotación se puede entregar con un bono, pero solo si el bono es intransferible, no se puede cambiar por dinero, no es negociable y únicamente sirve para que el trabajador compre calzado y vestido de labor. Así lo explicó el Ministerio del Trabajo en el Concepto 23920 del 15 de mayo de 2025. Lo que la ley no permite es pagar la dotación en efectivo: el artículo 234 del Código Sustantivo del Trabajo lo prohíbe."
+      },
+      {
+        "type": "p",
+        "text": "Esta guía explica qué es un bono de dotación, quién tiene derecho, cuántos se entregan al año, de cuánto debe ser, qué errores convierten el bono en un pago en dinero y cómo probar que se entregó. Está escrita para áreas de talento humano, compras y SST que deben decidir entre bono y dotación física antes de cada entrega."
+      },
+      {
+        "type": "h2",
+        "text": "¿Qué es un bono de dotación?"
+      },
+      {
+        "type": "p",
+        "text": "Un bono de dotación es un documento o tarjeta que la empresa entrega al trabajador para que reclame su calzado y su vestido de labor en un almacén o proveedor. Reemplaza la entrega física de las prendas, pero no reemplaza la obligación: el trabajador sigue recibiendo calzado y ropa de trabajo, solo que los escoge y los retira él mismo."
+      },
+      {
+        "type": "p",
+        "text": "La dotación es una prestación social a cargo del empleador. Por eso el bono no es un premio ni un auxilio de libre uso. Su único fin es que el trabajador tenga calzado y vestido apropiados para su labor."
+      },
+      {
+        "type": "h2",
+        "text": "¿Es legal entregar la dotación con bonos?"
+      },
+      {
+        "type": "p",
+        "text": "Sí. En el Concepto 23920 de 2025, el Ministerio del Trabajo consideró que la entrega mediante bonos es un mecanismo válido para cumplir la obligación, siempre que el bono reúna estas condiciones:"
+      },
+      {
+        "type": "li",
+        "text": "Es intransferible: solo lo puede usar el trabajador que lo recibe."
+      },
+      {
+        "type": "li",
+        "text": "No representa un valor en dinero que el trabajador pueda cobrar."
+      },
+      {
+        "type": "li",
+        "text": "No es negociable: no se puede vender, cambiar ni ceder."
+      },
+      {
+        "type": "li",
+        "text": "Solo sirve para comprar calzado y vestido de labor."
+      },
+      {
+        "type": "p",
+        "text": "En un concepto posterior, el 23594 de 2026, el Ministerio volvió a señalar que los bonos para reclamar la dotación en un almacén son posibles siempre que se cumpla la finalidad de la norma. Los conceptos del Ministerio son orientadores y no obligatorios: si hay un conflicto, decide un juez. Este artículo es informativo y no reemplaza la asesoría de un abogado laboral."
+      },
+      {
+        "type": "h2",
+        "text": "Qué no puede ser un bono de dotación"
+      },
+      {
+        "type": "p",
+        "text": "El riesgo está en los bonos que, en la práctica, funcionan como dinero. Si el trabajador puede usar el bono en lo que quiera, la empresa queda expuesta a que se considere un pago en efectivo, que el artículo 234 del CST prohíbe. Estos son los casos que conviene evitar:"
+      },
+      {
+        "type": "li",
+        "text": "Transferencias, consignaciones o pagos en nómina con el concepto de dotación."
+      },
+      {
+        "type": "li",
+        "text": "Tarjetas de regalo o de compras de uso libre en supermercados o grandes superficies."
+      },
+      {
+        "type": "li",
+        "text": "Bonos que el trabajador puede regalar, vender o pasar a un familiar."
+      },
+      {
+        "type": "li",
+        "text": "Bonos que permiten comprar artículos que no son calzado ni ropa de trabajo."
+      },
+      {
+        "type": "li",
+        "text": "Bonos sin fecha de vencimiento ni registro de quién los recibió y cuándo."
+      },
+      {
+        "type": "h2",
+        "text": "¿Quién tiene derecho al bono de dotación?"
+      },
+      {
+        "type": "p",
+        "text": "El bono sigue las mismas reglas de la dotación. Según el artículo 230 del CST, tiene derecho el trabajador de un empleador que ocupa habitualmente uno o más trabajadores permanentes, siempre que gane hasta dos salarios mínimos legales mensuales vigentes y que, en la fecha de cada entrega, lleve más de tres meses trabajando en la empresa."
+      },
+      {
+        "type": "p",
+        "text": "La antigüedad se revisa en cada fecha de entrega. Un trabajador que todavía no cumple los tres meses el día de la entrega no recibe esa dotación, pero sí la siguiente si para entonces ya los cumple."
+      },
+      {
+        "type": "h2",
+        "text": "¿Cuántos bonos de dotación se entregan al año y en qué fechas?"
+      },
+      {
+        "type": "p",
+        "text": "Tres. El artículo 232 del CST fija tres entregas al año, y cada bono reemplaza una de ellas:"
+      },
+      {
+        "type": "li",
+        "text": "30 de abril."
+      },
+      {
+        "type": "li",
+        "text": "31 de agosto."
+      },
+      {
+        "type": "li",
+        "text": "20 de diciembre."
+      },
+      {
+        "type": "p",
+        "text": "Cada entrega corresponde a un par de zapatos y un vestido de labor. La obligación vence en cada fecha: entregar el bono días después no corrige el retraso."
+      },
+      {
+        "type": "h2",
+        "text": "¿De cuánto debe ser el bono de dotación?"
+      },
+      {
+        "type": "p",
+        "text": "La ley no fija un valor. El bono debe alcanzar para un par de zapatos y un vestido de labor apropiados para el trabajo que hace la persona. Un bono que solo alcanza para una camiseta, o para un calzado que no sirve en la operación, no cumple la finalidad de la dotación aunque cumpla las fechas."
+      },
+      {
+        "type": "p",
+        "text": "Para fijar el monto, lo práctico es cotizar primero lo que de verdad necesita cada cargo: el tipo de camisa o conjunto, el pantalón y el calzado. Con esa cotización la empresa sabe si el valor del bono es suficiente y puede justificarlo si alguien lo cuestiona."
+      },
+      {
+        "type": "h2",
+        "text": "Bono o dotación física: cuál conviene"
+      },
+      {
+        "type": "p",
+        "text": "Los dos cumplen la ley si se hacen bien. La diferencia está en el control que tiene la empresa sobre lo que el trabajador termina usando."
+      },
+      {
+        "type": "h3",
+        "text": "Cuándo conviene el bono"
+      },
+      {
+        "type": "li",
+        "text": "Cargos administrativos o de oficina sin uniforme corporativo obligatorio."
+      },
+      {
+        "type": "li",
+        "text": "Personal disperso en muchas ciudades donde la empresa no puede repartir prendas."
+      },
+      {
+        "type": "li",
+        "text": "Empresas que quieren que el trabajador escoja talla y modelo en el punto de venta."
+      },
+      {
+        "type": "h3",
+        "text": "Cuándo conviene la dotación física"
+      },
+      {
+        "type": "li",
+        "text": "Cuando la empresa necesita una imagen uniforme, con el mismo color, tela y logo bordado o estampado."
+      },
+      {
+        "type": "li",
+        "text": "Cuando el cargo exige un tipo de prenda o calzado concreto por la operación: dril para trabajo de campo, antifluido en salud, ropa clara en alimentos."
+      },
+      {
+        "type": "li",
+        "text": "Cuando SST necesita saber exactamente qué calzado usa cada persona."
+      },
+      {
+        "type": "li",
+        "text": "Cuando la empresa quiere un solo proveedor, una sola factura y un acta con referencias y tallas."
+      },
+      {
+        "type": "p",
+        "text": "Muchas empresas combinan las dos: dotación física para los cargos operativos y de atención al público, y bono para los administrativos."
+      },
+      {
+        "type": "h2",
+        "text": "El bono no reemplaza los elementos de protección personal"
+      },
+      {
+        "type": "p",
+        "text": "La dotación y los EPP son obligaciones distintas. Los elementos de protección personal, como el casco, los guantes, la protección auditiva o las botas de seguridad cuando el riesgo las exige, los debe suministrar el empleador sin ningún costo para el trabajador, según el parágrafo 1 del artículo 2.2.4.6.24 del Decreto 1072 de 2015. Esa obligación cubre a todos los trabajadores expuestos al riesgo, sin importar cuánto ganan."
+      },
+      {
+        "type": "p",
+        "text": "Por eso un bono de dotación no sirve para cubrir los EPP. Si un cargo necesita botas de seguridad, la empresa debe definirlas con SST y entregarlas aparte, sin descontarlas del bono."
+      },
+      {
+        "type": "h2",
+        "text": "Cómo probar que entregaste el bono"
+      },
+      {
+        "type": "p",
+        "text": "Si un trabajador afirma que nunca recibió la dotación, le corresponde al empleador demostrar que sí la entregó. Así lo indicó el Ministerio del Trabajo en el Concepto 23594 de 2026, que menciona como pruebas el acta o formato de entrega firmado por el trabajador, las facturas y el registro de bonos o vales. Con bonos, conviene guardar:"
+      },
+      {
+        "type": "li",
+        "text": "Un registro de cada bono con número, trabajador, cédula, fecha de entrega y entrega del año a la que corresponde."
+      },
+      {
+        "type": "li",
+        "text": "La firma del trabajador al recibir el bono."
+      },
+      {
+        "type": "li",
+        "text": "El reporte del almacén o proveedor con la fecha en que el bono se redimió y qué se compró."
+      },
+      {
+        "type": "li",
+        "text": "Las condiciones escritas del bono: intransferible, sin valor en dinero y solo para calzado y vestido de labor."
+      },
+      {
+        "type": "h2",
+        "text": "Errores comunes con el bono de dotación"
+      },
+      {
+        "type": "li",
+        "text": "Entregar el bono después del 30 de abril, el 31 de agosto o el 20 de diciembre."
+      },
+      {
+        "type": "li",
+        "text": "Usar tarjetas de regalo de libre uso."
+      },
+      {
+        "type": "li",
+        "text": "Fijar un valor que no alcanza para un par de zapatos y un vestido de labor."
+      },
+      {
+        "type": "li",
+        "text": "No guardar la firma de recibido ni el reporte de redención."
+      },
+      {
+        "type": "li",
+        "text": "Pensar que el bono también cubre las botas de seguridad u otros EPP."
+      },
+      {
+        "type": "li",
+        "text": "Pagar la dotación en dinero al terminar el contrato para cerrar el tema: el artículo 234 prohíbe pagar la dotación en dinero."
+      },
+      {
+        "type": "h2",
+        "text": "Cómo pasar del bono a la dotación física"
+      },
+      {
+        "type": "p",
+        "text": "Si la empresa decide entregar prendas en lugar de bonos, el trabajo empieza con una lista por cargo: qué prenda, qué tela, qué calzado y qué tallas. Con esa lista se cotiza y se planea la entrega contra las tres fechas de ley. En Agencias Nacionales fabricamos uniformes de trabajo y calzado de dotación en Envigado, Antioquia, y distribuimos calzado de seguridad y EPP. No hay pedido mínimo por producto. Las referencias de línea se entregan de inmediato según disponibilidad, y las prendas especiales o con bordado tardan hasta 45 días calendario, así que para la entrega del 20 de diciembre el pedido debe hacerse con tiempo."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-de-dotacion-empresa",
+    "title": "Gestión de dotación: cómo administrarla en una empresa paso a paso",
+    "description": "Gestión de dotación en 8 pasos: quién tiene derecho, ficha por cargo, tallas, calendario de pedidos, recepción, acta de entrega, reposición de EPP e indicadores.",
+    "excerpt": "La gestión de dotación es el proceso con el que una empresa define, compra, entrega, registra y repone uniformes, calzado y EPP por cargo, cumpliendo la ley y las necesidades de SST.",
+    "date": "5 dic 2026",
+    "dateISO": "2026-12-05",
+    "tag": "Tips",
+    "author": "Agencias Nacionales",
+    "image": "gestion-de-dotacion-empresa.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "La gestión de dotación es el proceso con el que una empresa define, compra, entrega, registra y repone los uniformes, el calzado y los elementos de protección personal de cada cargo. Bien hecha, cumple las tres fechas de ley (30 de abril, 31 de agosto y 20 de diciembre), entrega a cada persona lo que su trabajo exige y deja pruebas de cada entrega."
+      },
+      {
+        "type": "p",
+        "text": "En la mayoría de empresas el problema no es la compra sino lo que pasa alrededor: listas de tallas incompletas, pedidos hechos tarde, prendas que no corresponden al cargo y entregas sin firma. Esta guía ordena el proceso en ocho pasos que pueden aplicar talento humano, compras y SST, con una empresa de una sede o con varias."
+      },
+      {
+        "type": "h2",
+        "text": "Quién participa en la gestión de dotación"
+      },
+      {
+        "type": "li",
+        "text": "Talento humano: sabe quién tiene derecho a la dotación de ley, quién ingresa y quién sale."
+      },
+      {
+        "type": "li",
+        "text": "SST: define los elementos de protección personal según los riesgos de cada cargo."
+      },
+      {
+        "type": "li",
+        "text": "Compras: cotiza, compara proveedores, hace el pedido y controla el presupuesto."
+      },
+      {
+        "type": "li",
+        "text": "Jefes de área o de sede: recogen tallas, reciben y entregan."
+      },
+      {
+        "type": "p",
+        "text": "Conviene nombrar un responsable del proceso completo. Cuando cada área maneja su parte por separado, nadie ve el calendario entero y los pedidos llegan tarde."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 1. Separa la dotación de ley de los EPP"
+      },
+      {
+        "type": "p",
+        "text": "Son dos obligaciones distintas y se gestionan con dos listas."
+      },
+      {
+        "type": "li",
+        "text": "Dotación de ley: un par de zapatos y un vestido de labor, tres veces al año, para quien gana hasta dos salarios mínimos y lleva más de tres meses en la empresa en la fecha de entrega (artículos 230 y 232 del Código Sustantivo del Trabajo)."
+      },
+      {
+        "type": "li",
+        "text": "Elementos de protección personal: los que exige el riesgo del cargo, para todos los trabajadores expuestos, sin importar el salario y sin costo para ellos (Decreto 1072 de 2015, artículo 2.2.4.6.24, parágrafo 1). Se reponen cuando se desgastan o se dañan, no en fechas fijas."
+      },
+      {
+        "type": "p",
+        "text": "Muchas empresas también entregan uniforme a cargos que no tienen derecho a la dotación de ley, por imagen corporativa. Esa es una decisión interna y conviene escribirla en la política de dotación para que nadie la confunda con la obligación legal."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 2. Define la dotación de cada cargo"
+      },
+      {
+        "type": "p",
+        "text": "Haz una ficha por cargo, no por persona. Cada ficha dice qué prendas, qué tela, qué color, qué calzado, qué EPP y qué personalización lleva. Por ejemplo, un auxiliar de bodega puede llevar camisa y pantalón en dril, botas de seguridad y chaleco reflectivo; una recepcionista, camisa oxford y calzado de dotación cerrado."
+      },
+      {
+        "type": "p",
+        "text": "La ficha evita que cada sede compre algo distinto y permite cotizar con varios proveedores sobre la misma base. Si un cargo cambia de riesgo, se actualiza la ficha y SST la firma."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 3. Consolida las tallas antes de cotizar"
+      },
+      {
+        "type": "p",
+        "text": "La talla es la causa más común de cambios y devoluciones. Pide las tallas por prenda y por calzado con un formato único, con nombre, cédula, cargo, sede y talla de camisa, pantalón y calzado. Revisa la lista contra la nómina activa antes de enviarla al proveedor: quien ya salió de la empresa no debe aparecer y quien acaba de entrar sí."
+      },
+      {
+        "type": "p",
+        "text": "Para personal nuevo, define una talla de reserva por cargo y un pequeño inventario para no esperar al siguiente pedido."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 4. Arma el calendario de pedidos hacia atrás"
+      },
+      {
+        "type": "p",
+        "text": "Las fechas de entrega de ley no se mueven, así que el calendario se arma restando el tiempo de producción. Las prendas de línea pueden entregarse de inmediato según el inventario, pero las prendas especiales o con bordado pueden tardar hasta 45 días calendario. Con ese margen, las fechas límite para pedir son aproximadamente:"
+      },
+      {
+        "type": "li",
+        "text": "Para la entrega del 30 de abril: pedido antes del 16 de marzo."
+      },
+      {
+        "type": "li",
+        "text": "Para la entrega del 31 de agosto: pedido antes del 17 de julio."
+      },
+      {
+        "type": "li",
+        "text": "Para la entrega del 20 de diciembre: pedido antes del 5 de noviembre."
+      },
+      {
+        "type": "p",
+        "text": "Antes de cada fecha límite hay que tener la lista de beneficiarios, las tallas y la cotización aprobada. Por eso el ciclo de cada entrega empieza unas tres semanas antes del pedido."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 5. Cotiza y elige proveedor con la misma base"
+      },
+      {
+        "type": "p",
+        "text": "Envía a cada proveedor la misma ficha por cargo, las cantidades por talla y las sedes de entrega. Así las cotizaciones se pueden comparar. Revisa qué fabrica el proveedor y qué distribuye, los plazos para prendas de línea y personalizadas, si hay pedido mínimo, las condiciones de envío y cómo maneja los cambios de talla."
+      },
+      {
+        "type": "p",
+        "text": "Para cargos con muchos trabajadores, una prueba piloto con algunas personas antes del pedido completo permite revisar tallaje, tela y comodidad sin arriesgar toda la compra."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 6. Recibe el pedido contra lo que pediste"
+      },
+      {
+        "type": "p",
+        "text": "Antes de repartir, compara lo recibido con la orden de compra: referencias, colores, tallas, cantidades, bordado o estampado y estado de las prendas. Si algo no coincide, se reporta al proveedor con el detalle por talla y por sede. Repartir primero y revisar después multiplica los reclamos."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 7. Entrega con acta firmada"
+      },
+      {
+        "type": "p",
+        "text": "Cada entrega debe quedar registrada con la fecha, el trabajador, la cédula, el cargo, las prendas y el calzado entregados con su talla, y la firma de quien recibe. Si un trabajador reclama que no recibió la dotación, es la empresa la que debe probar que sí la entregó. Así lo señaló el Ministerio del Trabajo en el Concepto 23594 de 2026, que menciona como pruebas el acta o formato de entrega firmado, las facturas y el registro de bonos o vales."
+      },
+      {
+        "type": "p",
+        "text": "Para los EPP conviene un registro aparte, porque se entregan y se reponen en fechas distintas a la dotación de ley."
+      },
+      {
+        "type": "h2",
+        "text": "Paso 8. Repone los EPP por desgaste, no por calendario"
+      },
+      {
+        "type": "p",
+        "text": "La dotación de ley tiene fechas fijas. Los EPP no: se cambian cuando están desgastados, dañados o cuando el fabricante indica que terminó su vida útil. Lleva un registro de consumo por cargo y por sede, con lo entregado y el motivo de cada reposición. Con unos meses de datos sabrás cuántos guantes, tapones o pares de botas consume cada cargo y podrás mantener un stock mínimo por sede sin sobrecomprar."
+      },
+      {
+        "type": "h2",
+        "text": "Indicadores para medir la gestión de dotación"
+      },
+      {
+        "type": "li",
+        "text": "Porcentaje de entregas hechas a tiempo en cada fecha de ley."
+      },
+      {
+        "type": "li",
+        "text": "Porcentaje de prendas cambiadas por talla."
+      },
+      {
+        "type": "li",
+        "text": "Porcentaje de trabajadores con acta de entrega firmada."
+      },
+      {
+        "type": "li",
+        "text": "Costo de dotación por trabajador y por cargo al año."
+      },
+      {
+        "type": "li",
+        "text": "Consumo de EPP por cargo y por mes."
+      },
+      {
+        "type": "li",
+        "text": "Reclamos de los trabajadores por calidad o comodidad."
+      },
+      {
+        "type": "h2",
+        "text": "Errores comunes en la gestión de dotación"
+      },
+      {
+        "type": "li",
+        "text": "Pedir la dotación de diciembre en diciembre."
+      },
+      {
+        "type": "li",
+        "text": "Usar la lista de tallas del año anterior sin revisarla."
+      },
+      {
+        "type": "li",
+        "text": "Comprar la misma prenda para todos los cargos, sin importar el riesgo ni la tarea."
+      },
+      {
+        "type": "li",
+        "text": "Mezclar en un mismo registro la dotación de ley y los EPP."
+      },
+      {
+        "type": "li",
+        "text": "Entregar sin acta o con actas sin firma."
+      },
+      {
+        "type": "li",
+        "text": "Pagar la dotación en dinero, que el artículo 234 del CST prohíbe."
+      },
+      {
+        "type": "h2",
+        "text": "Qué registrar en la hoja de control de dotación"
+      },
+      {
+        "type": "p",
+        "text": "Una hoja de cálculo bien armada basta para empezar. Estas columnas cubren lo esencial:"
+      },
+      {
+        "type": "li",
+        "text": "Trabajador, cédula, cargo, sede y fecha de ingreso."
+      },
+      {
+        "type": "li",
+        "text": "Salario, para saber si tiene derecho a la dotación de ley."
+      },
+      {
+        "type": "li",
+        "text": "Tallas de camisa, pantalón y calzado."
+      },
+      {
+        "type": "li",
+        "text": "Prendas y calzado entregados en cada fecha de ley, con la fecha real de entrega."
+      },
+      {
+        "type": "li",
+        "text": "EPP entregados, fecha y motivo de reposición."
+      },
+      {
+        "type": "li",
+        "text": "Enlace o número del acta firmada."
+      },
+      {
+        "type": "p",
+        "text": "En Agencias Nacionales fabricamos uniformes de trabajo y calzado de dotación en Envigado, Antioquia, y distribuimos calzado de seguridad y EPP, de modo que una empresa puede cotizar toda la dotación en una sola solicitud. No hay pedido mínimo por producto y despachamos a todo Colombia; el envío requiere una compra mínima de $500.000 sumando todo el pedido."
+      },
+      {
+        "type": "p",
+        "text": "Este artículo es informativo y no reemplaza la asesoría de un abogado laboral ni de un profesional de SST."
+      }
+    ]
+  },
+  {
+    "slug": "dotacion-de-calzado-industrial",
+    "title": "Dotación de calzado industrial: qué entregar por cargo y cada cuánto",
+    "description": "Dotación de calzado industrial en Colombia: diferencia entre calzado de labor y calzado de seguridad, qué bota entregar según el riesgo, cada cuánto y cómo definir tallas.",
+    "excerpt": "En Colombia el calzado de trabajo responde a dos obligaciones distintas: el calzado de labor de la dotación de ley y el calzado de seguridad que exige el riesgo de cada cargo.",
+    "date": "5 dic 2026",
+    "dateISO": "2026-12-05",
+    "tag": "Tips",
+    "author": "Agencias Nacionales",
+    "image": "dotacion-de-calzado-industrial.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "En Colombia la dotación de calzado industrial responde a dos obligaciones distintas. La primera es la dotación de ley: un par de zapatos de labor tres veces al año para quien gana hasta dos salarios mínimos y lleva más de tres meses en la empresa. La segunda es el calzado de seguridad, que es un elemento de protección personal: lo debe entregar la empresa, sin costo, a todo trabajador expuesto a un riesgo para los pies, sin importar su salario."
+      },
+      {
+        "type": "p",
+        "text": "Confundir las dos lleva a errores caros: entregar tenis donde se necesitaba una bota con puntera, o comprar botas de seguridad para cargos que solo necesitan un zapato cómodo y fácil de limpiar. Esta guía explica qué calzado corresponde a cada caso, cómo elegirlo según el riesgo, cada cuánto se entrega y cómo organizar las tallas."
+      },
+      {
+        "type": "h2",
+        "text": "Calzado de dotación y calzado de seguridad: la diferencia"
+      },
+      {
+        "type": "h3",
+        "text": "Calzado de labor (dotación de ley)"
+      },
+      {
+        "type": "p",
+        "text": "Lo exige el artículo 230 del Código Sustantivo del Trabajo. Se entrega el 30 de abril, el 31 de agosto y el 20 de diciembre (artículo 232) y no se puede pagar en dinero (artículo 234). Debe ser apropiado para el trabajo, pero la ley no exige que tenga puntera ni otra protección. Para cargos de oficina, atención al público, aseo o cocina suelen bastar tenis, mocasines, valetas o zapatos tipo crocs."
+      },
+      {
+        "type": "h3",
+        "text": "Calzado de seguridad (elemento de protección personal)"
+      },
+      {
+        "type": "p",
+        "text": "Lo exige el riesgo, no el salario. El parágrafo 1 del artículo 2.2.4.6.24 del Decreto 1072 de 2015 obliga al empleador a suministrar los elementos de protección personal sin ningún costo para el trabajador. La Resolución 2400 de 1979, en su artículo 177, describe tipos de calzado de seguridad según el riesgo: con puntera para la caída de objetos o el aprisionamiento de los pies, con puntera y suela de acero contra clavos, y calzado aislante o que no produzca chispas para riesgos eléctricos o explosivos."
+      },
+      {
+        "type": "p",
+        "text": "Un mismo trabajador puede necesitar las dos cosas. Si la bota de seguridad también sirve como calzado de labor, la empresa puede entregarla en las fechas de ley, pero eso no reemplaza la obligación de reponerla cuando se dañe."
+      },
+      {
+        "type": "h2",
+        "text": "Qué calzado entregar según el riesgo del cargo"
+      },
+      {
+        "type": "p",
+        "text": "La elección la hace SST a partir de la matriz de riesgos de cada cargo. Estas son las situaciones más comunes y el tipo de calzado que suele corresponder:"
+      },
+      {
+        "type": "li",
+        "text": "Caída de objetos, cargas o aplastamiento (bodegas, construcción, logística, metalmecánica): bota con puntera de seguridad, de acero o no metálica."
+      },
+      {
+        "type": "li",
+        "text": "Riesgo eléctrico (electricistas, mantenimiento, redes): bota dieléctrica, sin partes metálicas. Las botas Gazella e Híbrida que distribuimos tienen puntera no metálica, son 100% dieléctricas y vienen en tallas 34 a 46."
+      },
+      {
+        "type": "li",
+        "text": "Objetos punzantes en el piso (obras, chatarra, reciclaje): bota con puntera y plantilla resistente a la perforación, como la Bota Workman Super Safety con puntera y plantilla de acero."
+      },
+      {
+        "type": "li",
+        "text": "Agua, barro o humedad constante (campo, lavado, plantas de proceso): bota de PVC o caucho impermeable, de caña alta si hay barro o charcos."
+      },
+      {
+        "type": "li",
+        "text": "Industria de alimentos y cuartos fríos: bota blanca impermeable y fácil de lavar, como la Bota Workman Food Industry Blanca; si además hay caída de objetos, la versión Safety con puntera de acero."
+      },
+      {
+        "type": "li",
+        "text": "Soldadura: bota de cuero sin cordones expuestos para que la escoria no entre, como la Bota Soldador Inyectada, con puntera de policarbonato no metálica y propiedades dieléctricas."
+      },
+      {
+        "type": "li",
+        "text": "Cargos sin riesgo mecánico (oficina, recepción, atención al cliente, aseo, servicios generales): calzado de dotación cerrado y cómodo para jornadas largas."
+      },
+      {
+        "type": "p",
+        "text": "Antes de comprar, revisa en la ficha del fabricante qué protecciones certifica cada referencia y bajo qué norma. Por ejemplo, la Bota Workman Safety Waterproof está certificada bajo la norma ASTM F2413-18 según su fabricante, Croydon. Si una referencia no trae esa información, pídela al proveedor por escrito."
+      },
+      {
+        "type": "h2",
+        "text": "¿Cada cuánto se entrega el calzado de trabajo?"
+      },
+      {
+        "type": "p",
+        "text": "Depende de la obligación:"
+      },
+      {
+        "type": "li",
+        "text": "Calzado de labor de la dotación de ley: un par en cada una de las tres fechas del año (30 de abril, 31 de agosto y 20 de diciembre) para quienes tienen derecho."
+      },
+      {
+        "type": "li",
+        "text": "Calzado de seguridad: cuando el trabajador empieza a estar expuesto al riesgo y cada vez que el par se desgasta o se daña. No hay una fecha fija en la ley; lo define la inspección del calzado y la vida útil que indique el fabricante."
+      },
+      {
+        "type": "p",
+        "text": "Señales de que un par de seguridad debe cambiarse: la suela perdió el labrado o está despegada, la puntera quedó expuesta o deformada tras un golpe, hay cortes o perforaciones, la bota impermeable deja pasar agua o el calzado dieléctrico estuvo en condiciones que el fabricante indica como causa de pérdida de su aislamiento. Un registro de reposición por cargo te dirá cuántos pares consume cada área al año."
+      },
+      {
+        "type": "h2",
+        "text": "Cómo definir las tallas sin devoluciones"
+      },
+      {
+        "type": "li",
+        "text": "Pide la talla de calzado con el mismo formato que las de prendas: nombre, cédula, cargo, sede y talla."
+      },
+      {
+        "type": "li",
+        "text": "Pregunta si la persona usa plantilla ortopédica o media gruesa, porque cambia la talla que necesita."
+      },
+      {
+        "type": "li",
+        "text": "Haz una prueba con algunas personas por cargo antes del pedido completo, sobre todo si cambias de referencia."
+      },
+      {
+        "type": "li",
+        "text": "Revisa que la referencia exista en las tallas extremas que necesitas, tanto pequeñas como grandes."
+      },
+      {
+        "type": "li",
+        "text": "Deja un pequeño inventario de tallas frecuentes para personal nuevo y cambios urgentes."
+      },
+      {
+        "type": "h2",
+        "text": "Calzado de dotación para cargos sin riesgo mecánico"
+      },
+      {
+        "type": "p",
+        "text": "No todos los cargos necesitan bota. En Agencias Nacionales fabricamos calzado de dotación en Envigado, Antioquia: tenis, mocasines, valetas y zapatos tipo crocs. Son una opción para recepción, oficina, atención al público, servicios generales o cocina, donde importan la comodidad durante la jornada, la presentación y la facilidad de limpieza. Para cocinas y zonas húmedas, revisa con SST si el piso exige una suela con características especiales antes de elegir la referencia."
+      },
+      {
+        "type": "h2",
+        "text": "Errores comunes en la dotación de calzado industrial"
+      },
+      {
+        "type": "li",
+        "text": "Entregar el mismo calzado a toda la empresa, sin revisar el riesgo de cada cargo."
+      },
+      {
+        "type": "li",
+        "text": "Descontar del salario el valor de las botas de seguridad: son EPP y se entregan sin costo."
+      },
+      {
+        "type": "li",
+        "text": "Pensar que el calzado de seguridad solo se entrega tres veces al año."
+      },
+      {
+        "type": "li",
+        "text": "Comprar una bota con puntera de acero para un cargo con riesgo eléctrico."
+      },
+      {
+        "type": "li",
+        "text": "Pedir tallas sin prueba y luego cambiar medio pedido."
+      },
+      {
+        "type": "li",
+        "text": "Entregar sin acta: la empresa debe poder probar qué par recibió cada persona y cuándo."
+      },
+      {
+        "type": "h2",
+        "text": "Cómo cotizar la dotación de calzado"
+      },
+      {
+        "type": "p",
+        "text": "Envía al proveedor la lista por cargo con el tipo de calzado definido por SST, las cantidades por talla y las sedes de entrega. En Agencias Nacionales no hay pedido mínimo por producto, cotizamos calzado de seguridad, calzado de dotación, uniformes y EPP en una sola solicitud, y despachamos a todo Colombia. El envío requiere una compra mínima de $500.000 sumando todo el pedido. Las referencias de línea se entregan según disponibilidad."
+      },
+      {
+        "type": "p",
+        "text": "Este artículo es informativo. La selección final del calzado de seguridad debe hacerla el responsable de SST de la empresa con base en la evaluación de riesgos."
+      }
+    ]
   }
 ]

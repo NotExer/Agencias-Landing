@@ -21,6 +21,18 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
   "/categoria/hospitalaria/": {
     "description": "Uniformes antifluidos, batas y conjuntos para clínicas, laboratorios y consultorios. Fabricación y atención desde Envigado para Medellín y Colombia."
   },
+  "/articulos-del-blog/bono-de-dotacion-colombia/": {
+    "title": "Bono de dotación en Colombia: cuándo es legal y cómo usarlo",
+    "description": "Bono de dotación: es legal si es intransferible, no se cambia por dinero y solo sirve para calzado y ropa de labor. Quién tiene derecho, fechas y monto."
+  },
+  "/articulos-del-blog/gestion-de-dotacion-empresa/": {
+    "title": "Gestión de dotación en empresas: guía paso a paso",
+    "description": "Cómo gestionar la dotación en 8 pasos: beneficiarios, ficha por cargo, tallas, fechas de pedido, acta de entrega, reposición de EPP e indicadores."
+  },
+  "/articulos-del-blog/dotacion-de-calzado-industrial/": {
+    "title": "Dotación de calzado industrial: qué entregar y cada cuánto",
+    "description": "Calzado de labor vs. calzado de seguridad: qué bota entregar según el riesgo, cada cuánto se cambia y cómo pedir tallas sin devoluciones. Guía para SST."
+  },
   "/articulos-del-blog/acta-entrega-dotacion-epp-empresa/": {
     "title": "Acta de entrega de dotación y EPP: formato y datos clave",
     "description": "Qué incluir en un acta de entrega de dotación y EPP: referencias, cantidades, tallas, firmas y registro de novedades para compras y SST."
