@@ -9,8 +9,8 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
     "description": "Cotiza elementos de protección personal en Medellín: cascos, guantes y protección visual, auditiva y respiratoria. Atención empresarial desde Envigado."
   },
   "/dotaciones-empresariales-colombia/": {
-    "title": "Dotaciones para Empresas en Colombia | Uniformes y EPP",
-    "description": "Cotiza uniformes, calzado y EPP para empresas en Colombia. Consolida cantidades, tallas y sedes en una solicitud. Despacho según condiciones del pedido."
+    "title": "Dotaciones Empresariales en Colombia | Uniformes, Calzado y EPP",
+    "description": "Dotaciones empresariales para compañías en toda Colombia: uniformes, calzado y EPP. Consolida cantidades, tallas y sedes en una sola cotización."
   },
   "/calzado-de-dotacion/": {
     "description": "Calzado de dotación para empresas: tenis, mocasines, valetas y zapatos de fácil limpieza. Atención desde Envigado para Medellín y Colombia. Cotiza."

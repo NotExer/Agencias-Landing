@@ -105,7 +105,7 @@ if (colombiaHeadings.length !== 1 || colombiaHeadings[0] !== "Dotaciones empresa
   console.error("The dotaciones Colombia page must have one intent-matched H1.");
   process.exit(1);
 }
-if (!colombiaLanding.includes("<title>Dotaciones para Empresas en Colombia | Uniformes y EPP</title>")) {
+if (!colombiaLanding.includes("<title>Dotaciones Empresariales en Colombia | Uniformes, Calzado y EPP</title>")) {
   console.error("The dotaciones Colombia page has the wrong title.");
   process.exit(1);
 }
