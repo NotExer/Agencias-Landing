@@ -31,6 +31,7 @@ Cada producto tiene su propia ficha en `/producto/[nombre]` con descripción, es
 - [Bono de dotación en Colombia](https://agenciasnacionales.com/articulos-del-blog/bono-de-dotacion-colombia/): Cuándo es legal entregar la dotación con bonos, cuántos se entregan al año y cómo probar la entrega.
 - [Gestión de dotación paso a paso](https://agenciasnacionales.com/articulos-del-blog/gestion-de-dotacion-empresa/): Ficha por cargo, tallas, calendario de pedidos, acta de entrega, reposición de EPP e indicadores.
 - [Dotación de calzado industrial](https://agenciasnacionales.com/articulos-del-blog/dotacion-de-calzado-industrial/): Diferencia entre calzado de labor y calzado de seguridad, qué bota entregar según el riesgo y cada cuánto.
+- [Tipos de tela para uniformes de trabajo](https://agenciasnacionales.com/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/): Dril, oxford, índigo y antifluido: cuál elegir para la ropa de trabajo de cada cargo.
 - [Acta de entrega de dotación y EPP](https://agenciasnacionales.com/articulos-del-blog/acta-entrega-dotacion-epp-empresa/): Qué debe incluir el formato de entrega para evitar reclamos.
 - [Dotación de diciembre](https://agenciasnacionales.com/articulos-del-blog/planear-compra-dotacion-diciembre/): Cómo planear la compra para llegar al 20 de diciembre.
 

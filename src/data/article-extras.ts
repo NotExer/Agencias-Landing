@@ -232,6 +232,58 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Ver calzado de trabajo y seguridad",
     },
   },
+  "tipos-de-tela-uniformes-de-trabajo": {
+    updatedISO: "2026-12-10",
+    updatedLabel: "10 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "Dril: la tela más resistente al roce; para operación, campo, mantenimiento y obra (camisas, pantalones y overoles).",
+      "Oxford: más liviana y formal; para oficina, recepción, ventas y atención al cliente.",
+      "Índigo (jean): resistente y de uso diario; para logística, bodegas, talleres y comercio.",
+      "Antifluido: repele salpicaduras de líquidos; para clínicas, laboratorios y consultorios.",
+      "La ley exige entregar vestido de labor (artículo 230 del CST), pero no fija la tela: se elige según el oficio y el riesgo de cada cargo.",
+    ],
+    faqs: [
+      {
+        question: "¿Cuál es la mejor tela para uniformes de trabajo?",
+        answer:
+          "Depende del cargo. Para trabajo físico con roce y lavado frecuente, el dril o el índigo; para oficina y atención al cliente, el oxford; para salud y laboratorios, el antifluido. Agencias Nacionales fabrica uniformes en las cuatro telas y los cotiza por cargo.",
+      },
+      {
+        question: "¿Qué diferencia hay entre dril y oxford?",
+        answer:
+          "El dril es un tejido de sarga firme y resistente al roce, pensado para dotación operativa. El oxford es más liviano y formal, y se usa en camisas de oficina y atención al público.",
+      },
+      {
+        question: "¿El jean sirve como dotación de trabajo?",
+        answer:
+          "Sí. El jean índigo es resistente y se usa en dotación de logística, bodegas, talleres y comercio. La ley exige entregar vestido de labor, pero no fija la tela.",
+      },
+      {
+        question: "¿La tela antifluido es impermeable?",
+        answer:
+          "No. La tela antifluido repele salpicaduras, pero no reemplaza los elementos de protección personal. Si hay riesgo biológico, el área de Seguridad y Salud en el Trabajo define qué protección adicional se necesita.",
+      },
+      {
+        question: "¿Se puede bordar el logo en uniformes de dril, oxford o jean?",
+        answer:
+          "Sí. Las prendas se pueden personalizar con bordado, sublimación, DTF o serigrafía. Los pedidos personalizados tardan hasta 45 días calendario.",
+      },
+      {
+        question: "¿Hay pedido mínimo para cotizar ropa de trabajo?",
+        answer:
+          "No hay pedido mínimo por producto. Para envíos, la compra mínima es de $500.000 sumando todo el pedido.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza la ropa de trabajo de tu equipo",
+      text: "Envíanos los cargos, las cantidades, las tallas y la tela que prefieres para cada uno. Te cotizamos uniformes en dril, oxford, índigo o antifluido, con bordado o estampado si lo necesitas.",
+      whatsappMessage: "Hola, quiero cotizar uniformes de trabajo para mi empresa. Necesito ayuda para elegir la tela por cargo.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/camisas-de-dotacion/",
+      secondaryLabel: "Ver camisas de dotación en dril, oxford e índigo",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {

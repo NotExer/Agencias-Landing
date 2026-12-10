@@ -33,6 +33,10 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
     "title": "Dotación de calzado industrial: qué entregar y cada cuánto",
     "description": "Calzado de labor vs. calzado de seguridad: qué bota entregar según el riesgo, cada cuánto se cambia y cómo pedir tallas sin devoluciones. Guía para SST."
   },
+  "/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/": {
+    "title": "Tipos de tela para uniformes de trabajo: cuál elegir",
+    "description": "Dril, oxford, índigo o antifluido: qué tela elegir para la ropa de trabajo de cada cargo, cómo se comparan y qué revisar antes de cotizar la dotación."
+  },
   "/articulos-del-blog/acta-entrega-dotacion-epp-empresa/": {
     "title": "Acta de entrega de dotación y EPP: formato y datos clave",
     "description": "Qué incluir en un acta de entrega de dotación y EPP: referencias, cantidades, tallas, firmas y registro de novedades para compras y SST."
