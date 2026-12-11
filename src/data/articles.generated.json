@@ -12009,9 +12009,9 @@
   },
   {
     "slug": "tipos-de-tela-uniformes-de-trabajo",
-    "title": "Tipos de tela para uniformes de trabajo: dril, oxford, índigo y antifluido",
-    "description": "Qué tela elegir para la ropa de trabajo de tu empresa: dril, oxford, índigo o antifluido. Comparativo por resistencia, uso y cargo, y qué revisar antes de cotizar.",
-    "excerpt": "Para uniformes de trabajo se usan sobre todo cuatro telas: dril, oxford, índigo y antifluido. Cuál conviene a cada cargo y qué revisar antes de cotizar.",
+    "title": "Tipos de tela para uniformes de trabajo: dril, oxford, índigo, supervertigo y antifluido",
+    "description": "Qué tela elegir para la ropa de trabajo de tu empresa: dril, oxford, índigo, supervertigo o antifluido. Comparativo por uso y cargo, y qué revisar antes de cotizar.",
+    "excerpt": "Para uniformes de trabajo se usan sobre todo cinco telas: dril, oxford, índigo, supervertigo y antifluido. Cuál conviene a cada cargo y qué revisar antes de cotizar.",
     "date": "10 dic 2026",
     "dateISO": "2026-12-10",
     "tag": "Tips",
@@ -12020,11 +12020,11 @@
     "blocks": [
       {
         "type": "p",
-        "text": "Para uniformes de trabajo en Colombia se usan sobre todo cuatro telas: dril para operación, campo y mantenimiento; oxford para oficina y atención al cliente; índigo (jean) para logística, bodegas, talleres y comercio; y antifluido para clínicas, laboratorios y consultorios. Agencias Nacionales, fabricante de dotaciones con sede en Envigado desde 1969, confecciona camisas, pantalones, jeans, overoles y uniformes antifluidos en estas telas y los cotiza por cargo, talla y personalización."
+        "text": "Para uniformes de trabajo en Colombia se usan sobre todo cinco telas: dril para operación, campo y mantenimiento; oxford para oficina y atención al cliente; índigo (jean) para logística, bodegas, talleres y comercio; supervertigo, una tela de poliéster, para uniformes de presentación; y antifluido para clínicas, laboratorios y consultorios. Agencias Nacionales, fabricante de dotaciones con sede en Envigado desde 1969, confecciona camisas, pantalones, jeans, overoles y uniformes antifluidos en estas telas y los cotiza por cargo, talla y personalización."
       },
       {
         "type": "p",
-        "text": "La tela define cuánto dura la prenda, qué tan fresca es en la jornada y qué imagen da el equipo. Esta guía compara las cuatro telas, explica cuál conviene para cada cargo y qué revisar antes de pedir la cotización de la ropa de trabajo de tu empresa."
+        "text": "La tela define cuánto dura la prenda, qué tan fresca es en la jornada y qué imagen da el equipo. Esta guía compara las cinco telas, explica cuál conviene para cada cargo y qué revisar antes de pedir la cotización de la ropa de trabajo de tu empresa."
       },
       {
         "type": "h2",
@@ -12049,6 +12049,10 @@
       {
         "type": "li",
         "text": "Oxford: tejido de aspecto texturizado, más liviano y formal. Para oficina, recepción, ventas y atención al cliente. Prenda del catálogo: camisa oxford para hombre."
+      },
+      {
+        "type": "li",
+        "text": "Supervertigo: tela de poliéster de aspecto formal. Suele usarse en pantalones y prendas de uniformes institucionales, de presentación y de atención al público."
       },
       {
         "type": "li",
@@ -12088,6 +12092,18 @@
       },
       {
         "type": "h2",
+        "text": "Supervertigo: la tela de poliéster para uniformes de presentación"
+      },
+      {
+        "type": "p",
+        "text": "La tela supervertigo es un tejido de poliéster. Como otras telas de poliéster, se arruga poco, seca rápido después del lavado y conserva el color, por eso suele elegirse para pantalones y uniformes de presentación que deben verse bien durante toda la jornada."
+      },
+      {
+        "type": "p",
+        "text": "Funciona en cargos de oficina, recepción, ventas, vigilancia y atención al público. Para trabajos con roce fuerte, calor intenso o cerca de fuentes de calor, conviene el dril. Agencias Nacionales fabrica prendas en tela supervertigo y las cotiza por cargo, talla y personalización."
+      },
+      {
+        "type": "h2",
         "text": "Antifluido: la tela de la ropa hospitalaria"
       },
       {
@@ -12112,7 +12128,7 @@
       },
       {
         "type": "li",
-        "text": "Oficina, recepción y ventas: camisa oxford o camisa institucional."
+        "text": "Oficina, recepción y ventas: camisa oxford o camisa institucional, con pantalón en supervertigo si se busca una presentación formal."
       },
       {
         "type": "li",
@@ -12156,7 +12172,7 @@
       },
       {
         "type": "p",
-        "text": "Agencias Nacionales fabrica los uniformes de trabajo en dril, oxford, índigo y antifluido, y complementa la dotación con calzado y elementos de protección personal en la misma orden. No hay pedido mínimo por producto. Las prendas de línea se entregan de inmediato según disponibilidad, y las especiales o personalizadas tardan hasta 45 días calendario."
+        "text": "Agencias Nacionales fabrica los uniformes de trabajo en dril, oxford, índigo, supervertigo y antifluido, y complementa la dotación con calzado y elementos de protección personal en la misma orden. No hay pedido mínimo por producto. Las prendas de línea se entregan de inmediato según disponibilidad, y las especiales o personalizadas tardan hasta 45 días calendario."
       },
       {
         "type": "p",

@@ -233,13 +233,14 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
     },
   },
   "tipos-de-tela-uniformes-de-trabajo": {
-    updatedISO: "2026-12-10",
-    updatedLabel: "10 dic 2026",
+    updatedISO: "2026-12-11",
+    updatedLabel: "11 dic 2026",
     summaryHeading: "Respuesta corta",
     summary: [
       "Dril: la tela más resistente al roce; para operación, campo, mantenimiento y obra (camisas, pantalones y overoles).",
       "Oxford: más liviana y formal; para oficina, recepción, ventas y atención al cliente.",
       "Índigo (jean): resistente y de uso diario; para logística, bodegas, talleres y comercio.",
+      "Supervertigo: tela de poliéster que se arruga poco y seca rápido; para pantalones y uniformes de presentación.",
       "Antifluido: repele salpicaduras de líquidos; para clínicas, laboratorios y consultorios.",
       "La ley exige entregar vestido de labor (artículo 230 del CST), pero no fija la tela: se elige según el oficio y el riesgo de cada cargo.",
     ],
@@ -260,6 +261,11 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
           "Sí. El jean índigo es resistente y se usa en dotación de logística, bodegas, talleres y comercio. La ley exige entregar vestido de labor, pero no fija la tela.",
       },
       {
+        question: "¿Qué es la tela supervertigo?",
+        answer:
+          "Es una tela de poliéster de aspecto formal. Se arruga poco y seca rápido, por eso se usa en pantalones y uniformes de oficina, recepción y atención al público. Agencias Nacionales fabrica prendas en supervertigo bajo cotización.",
+      },
+      {
         question: "¿La tela antifluido es impermeable?",
         answer:
           "No. La tela antifluido repele salpicaduras, pero no reemplaza los elementos de protección personal. Si hay riesgo biológico, el área de Seguridad y Salud en el Trabajo define qué protección adicional se necesita.",
@@ -277,7 +283,7 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
     ],
     cta: {
       heading: "Cotiza la ropa de trabajo de tu equipo",
-      text: "Envíanos los cargos, las cantidades, las tallas y la tela que prefieres para cada uno. Te cotizamos uniformes en dril, oxford, índigo o antifluido, con bordado o estampado si lo necesitas.",
+      text: "Envíanos los cargos, las cantidades, las tallas y la tela que prefieres para cada uno. Te cotizamos uniformes en dril, oxford, índigo, supervertigo o antifluido, con bordado o estampado si lo necesitas.",
       whatsappMessage: "Hola, quiero cotizar uniformes de trabajo para mi empresa. Necesito ayuda para elegir la tela por cargo.",
       label: "Cotizar por WhatsApp",
       secondaryHref: "/camisas-de-dotacion/",

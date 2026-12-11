@@ -35,7 +35,7 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
   },
   "/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/": {
     "title": "Tipos de tela para uniformes de trabajo: cuál elegir",
-    "description": "Dril, oxford, índigo o antifluido: qué tela elegir para la ropa de trabajo de cada cargo, cómo se comparan y qué revisar antes de cotizar la dotación."
+    "description": "Dril, oxford, índigo, supervertigo o antifluido: qué tela elegir para la ropa de trabajo de cada cargo y qué revisar antes de cotizar la dotación."
   },
   "/articulos-del-blog/acta-entrega-dotacion-epp-empresa/": {
     "title": "Acta de entrega de dotación y EPP: formato y datos clave",
