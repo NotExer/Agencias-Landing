@@ -100,16 +100,16 @@ export const prendas: Record<string, PrendaLandingData> = {
   "uniformes-epm": {
     route: "uniformes-epm",
     title: "Uniformes EPM para Contratistas | Camisa, Pantalón y Pava",
-    description: "Agencias Nacionales es proveedor de EPM: camisa, pantalón y pava EPM para empresas contratistas. Cotiza por tallas y cantidades, sin pedido mínimo por producto.",
+    description: "Agencias Nacionales es proveedor de EPM: camisa, pantalón, pava, chaleco, chaqueta y overol EPM para contratistas. Cotiza por tallas y cantidades.",
     heading: "Uniformes EPM para contratistas",
     heroAlt: "Uniformes de trabajo para contratistas de EPM",
-    heroDescription: "Agencias Nacionales es proveedor de EPM. Confeccionamos la camisa, el pantalón y la pava EPM para empresas contratistas y los cotizamos por tallas y cantidades.",
+    heroDescription: "Agencias Nacionales es proveedor de EPM. Confeccionamos camisa, pantalón, pava, chaleco, chaqueta y overol EPM para empresas contratistas y los cotizamos por tallas y cantidades.",
     heroImage: heroUniforme,
     productNames: ["Camisa EPM", "Pantalón EPM", "Pava EPM"],
-    statsLabel: "prendas del uniforme EPM: camisa, pantalón y pava.",
+    statsLabel: "prendas EPM con ficha en el catálogo; chaleco, chaqueta y overol bajo cotización.",
     usesEyebrow: "Uniforme completo",
     usesHeading: "Qué incluye el uniforme EPM para contratistas",
-    usesIntro: "El uniforme EPM se cotiza por prenda o completo. Estas son las tres prendas del catálogo; puedes pedirlas en la misma solicitud junto con el calzado y los elementos de protección personal de la cuadrilla.",
+    usesIntro: "El uniforme EPM se cotiza por prenda o completo. Camisa, pantalón y pava tienen ficha en el catálogo; chaleco, chaqueta y overol se cotizan directamente. Puedes pedirlas en la misma solicitud junto con el calzado y los elementos de protección personal de la cuadrilla.",
     uses: [
       {
         title: "Camisa EPM",
@@ -123,6 +123,10 @@ export const prendas: Record<string, PrendaLandingData> = {
         title: "Pava EPM",
         text: "Pava en dril para labores de campo, mantenimiento y operación, que completa el uniforme del personal en terreno.",
       },
+      {
+        title: "Chaleco, chaqueta y overol EPM",
+        text: "También confeccionamos chaleco EPM, chaqueta EPM y overol EPM para contratistas. Se cotizan por tallas y cantidades junto con el resto del uniforme.",
+      },
     ],
     faqs: [
       {
@@ -131,7 +135,11 @@ export const prendas: Record<string, PrendaLandingData> = {
       },
       {
         question: "¿Qué prendas tiene el uniforme EPM?",
-        answer: "El catálogo incluye camisa EPM, pantalón EPM y pava EPM. Se pueden cotizar por separado o como uniforme completo para cada persona de la cuadrilla.",
+        answer: "Agencias Nacionales confecciona camisa, pantalón, pava, chaleco, chaqueta y overol EPM. Se pueden cotizar por separado o como uniforme completo para cada persona de la cuadrilla.",
+      },
+      {
+        question: "¿Hacen chaleco, chaqueta y overol EPM?",
+        answer: "Sí. Además de la camisa, el pantalón y la pava, confeccionamos chaleco EPM, chaqueta EPM y overol EPM para empresas contratistas. Envíanos las prendas, cantidades y tallas para cotizarlos.",
       },
       {
         question: "¿Cómo cotizo uniformes EPM para mi empresa contratista?",
@@ -152,7 +160,7 @@ export const prendas: Record<string, PrendaLandingData> = {
         answer: "Sí. Atendemos Medellín y el Valle de Aburrá y despachamos a otras ciudades de Colombia con una compra mínima de $500.000.",
       },
     ],
-    quoteMessage: "Hola, somos contratistas de EPM y queremos cotizar uniformes EPM (camisa, pantalón y pava). Necesito información sobre tallas y cantidades.",
+    quoteMessage: "Hola, somos contratistas de EPM y queremos cotizar uniformes EPM (camisa, pantalón, pava, chaleco, chaqueta u overol). Necesito información sobre tallas y cantidades.",
     serviceType: "Confección de uniformes EPM para empresas contratistas",
     siblings: [
       { href: "/camisas-de-dotacion/", label: "Camisas de dotación" },
