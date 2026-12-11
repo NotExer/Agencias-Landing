@@ -139,7 +139,12 @@
     },
     {
       "source": "/uniforme-epm-contratista/",
-      "destination": "/producto/camisa-epm/",
+      "destination": "/uniformes-epm/",
+      "permanent": true
+    },
+    {
+      "source": "/pantal%C3%B3n-en-tela-supervertigo/",
+      "destination": "/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/",
       "permanent": true
     },
     {

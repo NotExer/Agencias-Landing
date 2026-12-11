@@ -55,6 +55,11 @@ const breadcrumbLd = {
       contactHref="/contacto/"
       info={product.info}
     />
+    {product.landing && (
+      <p class="mx-auto max-w-7xl px-5 pb-8 text-base sm:px-8 lg:px-10">
+        <a href={product.landing.href} class="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-900">{product.landing.label}</a>
+      </p>
+    )}
     <RelatedCategory currentSlug={product.slug} category={product.category} />
     <MoreProducts currentSlug={product.slug} category={product.category} />
   </main>

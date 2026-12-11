@@ -97,4 +97,67 @@ export const prendas: Record<string, PrendaLandingData> = {
     serviceType: "Suministro de camisas de dotación en dril, oxford e índigo para empresas",
     siblings: [],
   },
+  "uniformes-epm": {
+    route: "uniformes-epm",
+    title: "Uniformes EPM para Contratistas | Camisa, Pantalón y Pava",
+    description: "Agencias Nacionales es proveedor de EPM: camisa, pantalón y pava EPM para empresas contratistas. Cotiza por tallas y cantidades, sin pedido mínimo por producto.",
+    heading: "Uniformes EPM para contratistas",
+    heroAlt: "Uniformes de trabajo para contratistas de EPM",
+    heroDescription: "Agencias Nacionales es proveedor de EPM. Confeccionamos la camisa, el pantalón y la pava EPM para empresas contratistas y los cotizamos por tallas y cantidades.",
+    heroImage: heroUniforme,
+    productNames: ["Camisa EPM", "Pantalón EPM", "Pava EPM"],
+    statsLabel: "prendas del uniforme EPM: camisa, pantalón y pava.",
+    usesEyebrow: "Uniforme completo",
+    usesHeading: "Qué incluye el uniforme EPM para contratistas",
+    usesIntro: "El uniforme EPM se cotiza por prenda o completo. Estas son las tres prendas del catálogo; puedes pedirlas en la misma solicitud junto con el calzado y los elementos de protección personal de la cuadrilla.",
+    uses: [
+      {
+        title: "Camisa EPM",
+        text: "Camisa de manga larga en color caqui, con cuello y coderas en vinotinto, cinta reflectiva en el pecho y dos bolsillos con tapa.",
+      },
+      {
+        title: "Pantalón EPM",
+        text: "Pantalón vinotinto con bolsillos laterales y cinta reflectiva a la altura de la rodilla, pensado para jornadas de campo y operación.",
+      },
+      {
+        title: "Pava EPM",
+        text: "Pava en dril para labores de campo, mantenimiento y operación, que completa el uniforme del personal en terreno.",
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Agencias Nacionales es proveedor de EPM?",
+        answer: "Sí. Agencias Nacionales es proveedor de EPM y confecciona la camisa, el pantalón y la pava EPM para empresas contratistas.",
+      },
+      {
+        question: "¿Qué prendas tiene el uniforme EPM?",
+        answer: "El catálogo incluye camisa EPM, pantalón EPM y pava EPM. Se pueden cotizar por separado o como uniforme completo para cada persona de la cuadrilla.",
+      },
+      {
+        question: "¿Cómo cotizo uniformes EPM para mi empresa contratista?",
+        answer: "Envíanos el nombre de la empresa, las prendas, las cantidades y la talla de cada persona. Con esa información te enviamos una cotización formal por WhatsApp o correo.",
+      },
+      {
+        question: "¿Cuánto tarda la entrega?",
+        answer: "Las prendas de línea se entregan de inmediato según disponibilidad de tallas. Los pedidos especiales tardan hasta 45 días calendario; el plazo exacto se confirma en la cotización.",
+      },
+      {
+        question: "¿Puedo cotizar también calzado y EPP en el mismo pedido?",
+        answer: "Sí. Puedes pedir en una sola solicitud el uniforme EPM, el calzado de seguridad y los elementos de protección personal que necesita tu cuadrilla.",
+      },
+      COMMON_FAQ.minimo,
+      COMMON_FAQ.precios,
+      {
+        question: "¿Atienden contratistas fuera de Medellín?",
+        answer: "Sí. Atendemos Medellín y el Valle de Aburrá y despachamos a otras ciudades de Colombia con una compra mínima de $500.000.",
+      },
+    ],
+    quoteMessage: "Hola, somos contratistas de EPM y queremos cotizar uniformes EPM (camisa, pantalón y pava). Necesito información sobre tallas y cantidades.",
+    serviceType: "Confección de uniformes EPM para empresas contratistas",
+    siblings: [
+      { href: "/camisas-de-dotacion/", label: "Camisas de dotación" },
+      { href: "/calzado-de-dotacion/", label: "Calzado de dotación" },
+      { href: "/epp-medellin/", label: "EPP en Medellín" },
+    ],
+  },
 };
