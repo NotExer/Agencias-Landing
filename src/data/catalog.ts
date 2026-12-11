@@ -51,6 +51,7 @@ interface CatalogEntry {
   highlights?: typeof DEFAULT_HIGHLIGHTS;
   specs?:      string;
   seoTitle?:   string;
+  landing?:    { href: string; label: string };
 }
 
 
@@ -789,10 +790,12 @@ const CATALOG: CatalogEntry[] = [
     images:   ["Camisa EPM.jpg"],
     price:    119000,
     description: [
-      "Camisa institucional para dotaciones empresariales con una presentación limpia y uniforme.",
-      "Pensada para equipos que necesitan identidad corporativa y comodidad en el día a día.",
+      "Camisa EPM para contratistas: manga larga caqui con cuello y coderas vinotinto, cinta reflectiva y dos bolsillos con tapa.",
+      "Agencias Nacionales es proveedor de EPM y la cotiza por tallas y cantidades.",
     ],
     specs: "Camisa institucional · Uso corporativo · Presentación uniforme · Cómoda",
+    seoTitle: "Camisa EPM para Contratistas | Agencias Nacionales",
+    landing:  { href: "/uniformes-epm/", label: "Ver el uniforme EPM completo para contratistas" },
   },
 
   {
@@ -851,10 +854,12 @@ const CATALOG: CatalogEntry[] = [
     images:   ["Pantalon EPM.jpg"],
     price:    139000,
     description: [
-      "Pantalón de dotación con acabado profesional, ideal para uniformes institucionales y corporativos.",
-      "Su diseño busca comodidad, resistencia y una silueta limpia para jornadas laborales prolongadas.",
+      "Pantalón EPM para contratistas, color vinotinto, con bolsillos laterales y cinta reflectiva a la altura de la rodilla.",
+      "Agencias Nacionales es proveedor de EPM. Su diseño busca comodidad, resistencia y una silueta limpia para jornadas laborales prolongadas.",
     ],
     specs: "Uniforme institucional · Corte clásico · Uso diario · Alta resistencia al desgaste",
+    seoTitle: "Pantalón EPM para Contratistas | Agencias Nacionales",
+    landing:  { href: "/uniformes-epm/", label: "Ver el uniforme EPM completo para contratistas" },
   },
 
   {
@@ -900,10 +905,12 @@ const CATALOG: CatalogEntry[] = [
     images:   ["Pava EPM 1.avif", "Pava EPM 2.jpg"],
     price:    99000,
     description: [
-      "Pava en dril desarrollada para dotaciones institucionales y de operación, con una confección resistente y cómoda para uso diario.",
+      "Pava EPM en dril para contratistas, con una confección resistente y cómoda para uso diario. Agencias Nacionales es proveedor de EPM.",
       "Su diseño se adapta a labores de campo, mantenimiento y operación donde se requiere protección ligera y buena presentación.",
     ],
     specs: "Dril resistente · Uso institucional · Ajuste cómodo · Ideal para labores operativas",
+    seoTitle: "Pava EPM para Contratistas | Agencias Nacionales",
+    landing:  { href: "/uniformes-epm/", label: "Ver el uniforme EPM completo para contratistas" },
   },
 
   {
@@ -1722,6 +1729,7 @@ export interface Product {
   description: string[];
   inStock:     boolean;
   seoTitle?:   string;
+  landing?:    { href: string; label: string };
   info:        { title: string; content: string };
 }
 
@@ -1735,6 +1743,7 @@ export const products: Product[] = CATALOG.map((entry) => ({
   description: entry.description,
   inStock:     entry.inStock ?? true,
   seoTitle:    entry.seoTitle,
+  landing:     entry.landing,
   info: {
     title:   "Información",
     content: entry.specs ?? "Especificaciones técnicas próximamente.",
