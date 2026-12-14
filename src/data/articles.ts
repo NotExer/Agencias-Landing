@@ -149,6 +149,7 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "gestion-de-dotacion-empresa": "multisede",
   "dotacion-de-calzado-industrial": "calzado",
   "tipos-de-tela-uniformes-de-trabajo": "camisas",
+  "fabricante-o-distribuidor-de-dotacion": "compras",
 };
 
 /** Contextual link from a guide to the commercial page of its topic cluster. */
@@ -198,6 +199,7 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
 };
 
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
+  "fabricante-o-distribuidor-de-dotacion": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Elementos de protección personal", "epp")],
   "tipos-de-tela-uniformes-de-trabajo": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, product("Blue Jean Hombre"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "dotacion-de-calzado-industrial": [product("Bota Inyectada p/p Ref: Gazella / 100% Libre de Metal"), product("Bota Workman Super Safety P/Seg + Plantilla en Acero"), { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }],
   "casco-de-seguridad-guia-compra": [product("Casco Dieléctrico"), product("Casco Ref. 1300E"), category("Elementos de protección personal", "epp")],
@@ -216,6 +218,7 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
 };
 
 const RELATED_ARTICLES: Record<string, string[]> = {
+  "fabricante-o-distribuidor-de-dotacion": ["como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo", "dotacion-de-calzado-industrial"],
   [LEY_DOTACION_SLUG]: [DOTACION_DICIEMBRE_SLUG, "bono-de-dotacion-colombia", "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
   "bono-de-dotacion-colombia": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
   "gestion-de-dotacion-empresa": [LEY_DOTACION_SLUG, "acta-entrega-dotacion-epp-empresa", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "politica-interna-dotacion-reposicion-empresas-multisede"],
@@ -225,12 +228,12 @@ const RELATED_ARTICLES: Record<string, string[]> = {
   "acta-entrega-dotacion-epp-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "checklist-dotacion-nuevos-ingresos-empresa", "control-dotacion-contratistas-personal-temporal"],
   "cada-cuanto-renovar-uniformes-calzado-epp-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "como-crear-matriz-reposicion-epp-por-cargo-consumo", "politica-interna-dotacion-reposicion-empresas-multisede"],
   "checklist-dotacion-nuevos-ingresos-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "como-consolidar-tallas-dotacion-por-sede-sin-errores"],
-  "como-cotizar-dotaciones-empresariales-sin-errores": [DOTACION_DICIEMBRE_SLUG, "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-crear-ficha-tecnica-dotacion-por-cargo"],
-  "como-evaluar-proveedores-dotaciones-empresariales-colombia": ["como-cotizar-dotaciones-empresariales-sin-errores", "control-calidad-dotaciones-empresariales-checklist-compras-sst", "como-hacer-prueba-piloto-dotaciones-empresariales"],
+  "como-cotizar-dotaciones-empresariales-sin-errores": [DOTACION_DICIEMBRE_SLUG, "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-crear-ficha-tecnica-dotacion-por-cargo", "fabricante-o-distribuidor-de-dotacion"],
+  "como-evaluar-proveedores-dotaciones-empresariales-colombia": ["como-cotizar-dotaciones-empresariales-sin-errores", "control-calidad-dotaciones-empresariales-checklist-compras-sst", "como-hacer-prueba-piloto-dotaciones-empresariales", "fabricante-o-distribuidor-de-dotacion"],
   "como-planear-presupuesto-anual-dotaciones-empresariales": [LEY_DOTACION_SLUG, "cada-cuanto-renovar-uniformes-calzado-epp-empresa", "como-definir-stock-minimo-dotaciones-por-sede"],
   "como-hacer-prueba-piloto-dotaciones-empresariales": ["como-evaluar-proveedores-dotaciones-empresariales-colombia", "reducir-cambios-devoluciones-talla-dotaciones-empresariales", "control-calidad-dotaciones-empresariales-checklist-compras-sst"],
   "control-calidad-dotaciones-empresariales-checklist-compras-sst": ["acta-entrega-dotacion-epp-empresa", "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-armar-pliego-dotacion-epp-licitacion-privada", "tipos-de-tela-uniformes-de-trabajo"],
-  "como-armar-pliego-dotacion-epp-licitacion-privada": ["como-crear-ficha-tecnica-dotacion-por-cargo", "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores"],
+  "como-armar-pliego-dotacion-epp-licitacion-privada": ["como-crear-ficha-tecnica-dotacion-por-cargo", "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "fabricante-o-distribuidor-de-dotacion"],
   "como-crear-ficha-tecnica-dotacion-por-cargo": ["como-estandarizar-dotaciones-por-cargo-y-area", "como-armar-pliego-dotacion-epp-licitacion-privada", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo"],
   "como-estandarizar-dotaciones-por-cargo-y-area": ["como-crear-ficha-tecnica-dotacion-por-cargo", "politica-interna-dotacion-reposicion-empresas-multisede", "como-planear-presupuesto-anual-dotaciones-empresariales", "tipos-de-tela-uniformes-de-trabajo"],
   "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-estandarizar-dotaciones-por-cargo-y-area"],

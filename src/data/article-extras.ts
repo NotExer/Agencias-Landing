@@ -290,6 +290,57 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Ver camisas de dotación en dril, oxford e índigo",
     },
   },
+  "fabricante-o-distribuidor-de-dotacion": {
+    updatedISO: "2026-12-14",
+    updatedLabel: "14 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "Fabricante: confecciona la prenda; conviene para uniformes, ropa antifluida y calzado de dotación con logo, colores y tallas de la empresa.",
+      "Distribuidor: revende productos de marca; conviene para botas de seguridad y EPP, que no se confeccionan a pedido.",
+      "Lo más práctico: un proveedor que fabrique y distribuya, para cotizar toda la dotación en un solo pedido.",
+      "Agencias Nacionales fabrica uniformes, antifluidos y calzado de dotación en Envigado desde 1969, y distribuye botas de seguridad y EPP.",
+    ],
+    faqs: [
+      {
+        question: "¿Es mejor comprar la dotación a un fabricante o a un distribuidor?",
+        answer:
+          "Depende del producto. Los uniformes, la ropa antifluida y el calzado de dotación conviene comprarlos al fabricante, que ajusta tela, tallas y logo y repite la referencia en cada entrega. Las botas de seguridad y los EPP de marca se compran a un distribuidor. Un proveedor que haga las dos cosas simplifica la compra.",
+      },
+      {
+        question: "¿Agencias Nacionales es fabricante o distribuidor?",
+        answer:
+          "Las dos cosas. Agencias Nacionales fabrica uniformes de trabajo, uniformes antifluidos y ropa hospitalaria, y calzado de dotación (tenis, mocasines, valetas y tipo crocs). Distribuye botas de seguridad, como las de Croydon, y elementos de protección personal.",
+      },
+      {
+        question: "¿Comprar al fabricante es más barato?",
+        answer:
+          "No siempre. Se elimina un intermediario en las prendas que el fabricante confecciona, pero el precio depende de la tela, la cantidad, las tallas y la personalización. Compara cotizaciones con el mismo alcance.",
+      },
+      {
+        question: "¿Se puede poner el logo de la empresa en los EPP?",
+        answer:
+          "En Agencias Nacionales los EPP no se personalizan con logo. Las prendas sí: bordado, sublimación, DTF o serigrafía.",
+      },
+      {
+        question: "¿Cuánto tarda un pedido de dotación personalizada?",
+        answer:
+          "Los uniformes de línea se entregan de inmediato según disponibilidad. Los personalizados tardan hasta 45 días calendario, según la prenda y la cantidad.",
+      },
+      {
+        question: "¿Hay pedido mínimo?",
+        answer:
+          "No hay pedido mínimo por producto. Para envíos, la compra mínima es de $500.000 sumando todo el pedido.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza uniformes, calzado y EPP en un solo pedido",
+      text: "Envíanos los cargos, las cantidades y las tallas. Te cotizamos los uniformes y el calzado que fabricamos, y las botas de seguridad y los EPP que distribuimos.",
+      whatsappMessage: "Hola, quiero cotizar la dotación de mi empresa: uniformes, calzado y EPP.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/dotaciones-empresariales-colombia/",
+      secondaryLabel: "Ver dotaciones empresariales en Colombia",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {
