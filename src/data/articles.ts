@@ -152,6 +152,33 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "fabricante-o-distribuidor-de-dotacion": "compras",
 };
 
+/**
+ * Extra contextual links inside the body of specific guides. `after` is the
+ * start of the paragraph the link goes after.
+ */
+const ARTICLE_EXTRA_LINKS: Record<string, (ArticleCluster & { after: string })[]> = {
+  "control-dotacion-contratistas-personal-temporal": [
+    {
+      after: "En esta guía te mostramos cómo organizar el control de dotación para contratistas",
+      lead: "Si tu empresa es contratista de EPM, también fabricamos los",
+      anchor: "uniformes EPM para contratistas",
+      href: "/uniformes-epm/",
+    },
+  ],
+  "dotacion-personal-mantenimiento-facility-management": [
+    {
+      after: "Si tu empresa ya tiene varias sedes o varios contratistas",
+      lead: "Si parte de ese personal trabaja como contratista de EPM, revisa los",
+      anchor: "uniformes EPM: camisa, pantalón y pava",
+      href: "/uniformes-epm/",
+    },
+  ],
+};
+
+export function getArticleExtraLinks(slug: string): (ArticleCluster & { after: string })[] {
+  return ARTICLE_EXTRA_LINKS[slug] ?? [];
+}
+
 /** Contextual link from a guide to the commercial page of its topic cluster. */
 export function getArticleCluster(slug: string): ArticleCluster {
   return CLUSTERS[ARTICLE_CLUSTER[slug] ?? "compras"];

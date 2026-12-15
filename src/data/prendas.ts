@@ -20,6 +20,8 @@ export interface PrendaLandingData {
   quoteMessage: string;
   serviceType: string;
   siblings: { href: string; label: string }[];
+  /** Optional contextual link shown under the uses intro. */
+  extraLink?: { lead: string; anchor: string; href: string };
 }
 
 const COMMON_FAQ = {
@@ -55,6 +57,11 @@ export const prendas: Record<string, PrendaLandingData> = {
     usesEyebrow: "Según el cargo",
     usesHeading: "Qué camisa de dotación elegir para cada equipo",
     usesIntro: "La camisa de dotación se elige por la tela, el clima de la operación y la imagen que debe proyectar el cargo. Estas son las tres familias del catálogo.",
+    extraLink: {
+      lead: "Si tu empresa es contratista de EPM, la camisa EPM se complementa con pantalón y pava en los",
+      anchor: "uniformes EPM para contratistas",
+      href: "/uniformes-epm/",
+    },
     uses: [
       {
         title: "Dril: operación, campo y mantenimiento",

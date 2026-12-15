@@ -7,6 +7,7 @@ import missionPymeAvatar from "../../img/blog/author-misionpyme.jpg";
 import {
   articles,
   getArticleCluster,
+  getArticleExtraLinks,
   getArticleImage,
   getArticleLinks,
   getArticlePath,
@@ -46,6 +47,7 @@ for (const block of article.blocks) {
 }
 
 const cluster = getArticleCluster(article.slug);
+const extraLinks = getArticleExtraLinks(article.slug);
 const clusterLinkIndex = contentGroups.findIndex((block) => block.type === "p");
 const hasMissionPymeAvatar = article.author === "MisiónPyme";
 const extras = getArticleExtras(article.slug);
@@ -200,6 +202,17 @@ const faqSchema = extras?.faqs?.length
                   <p>{block.text}</p>
                   <p class="cluster-link">
                     {cluster.lead} <a href={cluster.href}>{cluster.anchor}</a>.
+                  </p>
+                </>
+              );
+            }
+            const extraLink = block.type === "p" ? extraLinks.find((link) => block.text.startsWith(link.after)) : undefined;
+            if (extraLink) {
+              return (
+                <>
+                  <p>{block.text}</p>
+                  <p class="cluster-link">
+                    {extraLink.lead} <a href={extraLink.href}>{extraLink.anchor}</a>.
                   </p>
                 </>
               );
