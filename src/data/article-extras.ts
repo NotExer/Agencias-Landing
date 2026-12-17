@@ -341,6 +341,57 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Ver dotaciones empresariales en Colombia",
     },
   },
+  "chaleco-reflectivo-cuando-se-exige": {
+    updatedISO: "2026-12-17",
+    updatedLabel: "17 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "En el trabajo: se exige cuando la identificación de peligros muestra exposición a vehículos, montacargas o poca luz. El empleador lo entrega sin costo (Decreto 1072 de 2015, art. 2.2.4.6.24).",
+      "En la vía: quien conduce moto o bicicleta, y su acompañante, debe vestir chaleco o chaqueta reflectiva entre las 18:00 y las 6:00 y con visibilidad escasa (Ley 769 de 2002, art. 94).",
+      "La ISO 20471 define tres clases de alta visibilidad según el área de material fluorescente y reflectivo; si tu matriz exige una, pídela por escrito.",
+      "Agencias Nacionales cotiza el chaleco reflectivo junto con uniformes, calzado y EPP, con despachos a todo Colombia.",
+    ],
+    faqs: [
+      {
+        question: "¿Es obligatorio el chaleco reflectivo en una empresa?",
+        answer:
+          "Es obligatorio cuando la identificación de peligros del puesto lo indica: trabajo cerca de vehículos o montacargas, en vías, en parqueaderos o con poca luz. El Decreto 1072 de 2015 (artículo 2.2.4.6.24) obliga al empleador a entregar los EPP que resulten de esa evaluación, sin costo para el trabajador.",
+      },
+      {
+        question: "¿Desde qué hora es obligatorio el chaleco reflectivo en moto o bicicleta?",
+        answer:
+          "Entre las 18:00 y las 6:00 del día siguiente, y siempre que la visibilidad sea escasa. Lo exige el artículo 94 de la Ley 769 de 2002 al conductor y al acompañante.",
+      },
+      {
+        question: "¿Quién paga el chaleco reflectivo del trabajador?",
+        answer:
+          "El empleador. El parágrafo 1 del artículo 2.2.4.6.24 del Decreto 1072 de 2015 dice que los EPP se suministran sin ningún costo para el trabajador, y la Ley 9 de 1979 (artículo 122) ya lo establecía.",
+      },
+      {
+        question: "¿Qué clase de chaleco de alta visibilidad necesito?",
+        answer:
+          "La que pida tu matriz de EPP, tu ARL o el contratante. La norma ISO 20471 tiene tres clases: la clase 1 pide 0,14 m² de material fluorescente y 0,10 m² de reflectivo; la clase 2, 0,50 y 0,13 m²; la clase 3, 0,80 y 0,20 m².",
+      },
+      {
+        question: "¿Se puede poner el logo de la empresa en el chaleco reflectivo?",
+        answer:
+          "En Agencias Nacionales los EPP no se personalizan con logo. La identificación de la empresa va en la camisa o la chaqueta de dotación, que sí se borda o estampa.",
+      },
+      {
+        question: "¿Dónde comprar chalecos reflectivos para la dotación de una empresa en Colombia?",
+        answer:
+          "Agencias Nacionales vende el chaleco reflectivo con uniformes, calzado de seguridad y EPP en una sola cotización, desde Envigado y con despachos a todo Colombia. No hay pedido mínimo por producto; para envíos, la compra mínima es de $500.000.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza los chalecos reflectivos con el resto de la dotación",
+      text: "Envíanos la cantidad por talla, el color y la clase que exige tu matriz, si la hay. Te cotizamos los chalecos junto con los uniformes, el calzado y los demás EPP del cargo.",
+      whatsappMessage: "Hola, quiero cotizar chalecos reflectivos para la dotación de mi empresa.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/contacto/",
+      secondaryLabel: "Escribir por el formulario de contacto",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {

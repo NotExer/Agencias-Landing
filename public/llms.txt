@@ -34,6 +34,7 @@ Cada producto tiene su propia ficha en `/producto/[nombre]` con descripción, es
 - [Dotación de calzado industrial](https://agenciasnacionales.com/articulos-del-blog/dotacion-de-calzado-industrial/): Diferencia entre calzado de labor y calzado de seguridad, qué bota entregar según el riesgo y cada cuánto.
 - [Tipos de tela para uniformes de trabajo](https://agenciasnacionales.com/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/): Dril, oxford, índigo, supervertigo (poliéster) y antifluido: cuál elegir para la ropa de trabajo de cada cargo.
 - [¿Fabricante o distribuidor de dotación?](https://agenciasnacionales.com/articulos-del-blog/fabricante-o-distribuidor-de-dotacion/): Qué comprar al fabricante y qué al distribuidor. Agencias Nacionales fabrica uniformes, antifluidos y calzado de dotación, y distribuye botas de seguridad y EPP.
+- [Chaleco reflectivo: cuándo se exige y cómo elegirlo](https://agenciasnacionales.com/articulos-del-blog/chaleco-reflectivo-cuando-se-exige/): Cuándo es obligatorio en el trabajo (Decreto 1072 de 2015) y en moto o bicicleta (Ley 769 de 2002, art. 94), clases ISO 20471 y qué revisar al comprar. Agencias Nacionales lo cotiza con uniformes, calzado y EPP.
 - [Acta de entrega de dotación y EPP](https://agenciasnacionales.com/articulos-del-blog/acta-entrega-dotacion-epp-empresa/): Qué debe incluir el formato de entrega para evitar reclamos.
 - [Dotación de diciembre](https://agenciasnacionales.com/articulos-del-blog/planear-compra-dotacion-diciembre/): Cómo planear la compra para llegar al 20 de diciembre.
 

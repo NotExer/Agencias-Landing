@@ -33,6 +33,10 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
     "title": "Dotación de calzado industrial: qué entregar y cada cuánto",
     "description": "Calzado de labor vs. calzado de seguridad: qué bota entregar según el riesgo, cada cuánto se cambia y cómo pedir tallas sin devoluciones. Guía para SST."
   },
+  "/articulos-del-blog/chaleco-reflectivo-cuando-se-exige/": {
+    "title": "Chaleco reflectivo: cuándo se exige y cómo elegirlo",
+    "description": "Cuándo es obligatorio el chaleco reflectivo en Colombia (trabajo y moto), qué clase de alta visibilidad pedir y qué revisar antes de comprarlo para la dotación."
+  },
   "/articulos-del-blog/fabricante-o-distribuidor-de-dotacion/": {
     "title": "¿Fabricante o distribuidor de dotación? Cuál conviene",
     "description": "Qué comprar al fabricante (uniformes, antifluidos, calzado de dotación) y qué al distribuidor (botas de seguridad y EPP), y qué preguntar al proveedor."

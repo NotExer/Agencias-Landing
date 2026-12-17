@@ -150,6 +150,7 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "dotacion-de-calzado-industrial": "calzado",
   "tipos-de-tela-uniformes-de-trabajo": "camisas",
   "fabricante-o-distribuidor-de-dotacion": "compras",
+  "chaleco-reflectivo-cuando-se-exige": "epp",
 };
 
 /**
@@ -157,6 +158,30 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
  * start of the paragraph the link goes after.
  */
 const ARTICLE_EXTRA_LINKS: Record<string, (ArticleCluster & { after: string })[]> = {
+  "dotacion-para-brigada-de-emergencias": [
+    {
+      after: "Este grupo permite reconocer a la brigada durante un ejercicio o una emergencia.",
+      lead: "Para definir el chaleco de la brigada, revisa",
+      anchor: "cuándo se exige el chaleco reflectivo y qué clase pedir",
+      href: "/articulos-del-blog/chaleco-reflectivo-cuando-se-exige/",
+    },
+  ],
+  "gestion-de-dotacion-empresa": [
+    {
+      after: "Haz una ficha por cargo, no por persona.",
+      lead: "Si un cargo trabaja cerca de vehículos o montacargas, revisa",
+      anchor: "cuándo se exige el chaleco reflectivo",
+      href: "/articulos-del-blog/chaleco-reflectivo-cuando-se-exige/",
+    },
+  ],
+  "dotacion-para-empresas-logistica-bodegas-por-cargo": [
+    {
+      after: "En logística suele funcionar mejor una lógica de capas y combinaciones",
+      lead: "Para elegir la capa de alta visibilidad, consulta",
+      anchor: "chaleco reflectivo: cuándo se exige y cómo elegirlo",
+      href: "/articulos-del-blog/chaleco-reflectivo-cuando-se-exige/",
+    },
+  ],
   "control-dotacion-contratistas-personal-temporal": [
     {
       after: "En esta guía te mostramos cómo organizar el control de dotación para contratistas",
@@ -226,6 +251,7 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
 };
 
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
+  "chaleco-reflectivo-cuando-se-exige": [product("Chaleco Reflectivo"), { label: "EPP para empresas en Colombia", href: "/epp-colombia/" }, { label: "Uniformes EPM con cinta reflectiva", href: "/uniformes-epm/" }],
   "fabricante-o-distribuidor-de-dotacion": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Elementos de protección personal", "epp")],
   "tipos-de-tela-uniformes-de-trabajo": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, product("Blue Jean Hombre"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "dotacion-de-calzado-industrial": [product("Bota Inyectada p/p Ref: Gazella / 100% Libre de Metal"), product("Bota Workman Super Safety P/Seg + Plantilla en Acero"), { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }],
@@ -245,6 +271,7 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
 };
 
 const RELATED_ARTICLES: Record<string, string[]> = {
+  "chaleco-reflectivo-cuando-se-exige": ["dotacion-para-empresas-logistica-bodegas-por-cargo", "dotacion-para-brigada-de-emergencias", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "casco-de-seguridad-guia-compra"],
   "fabricante-o-distribuidor-de-dotacion": ["como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo", "dotacion-de-calzado-industrial"],
   [LEY_DOTACION_SLUG]: [DOTACION_DICIEMBRE_SLUG, "bono-de-dotacion-colombia", "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
   "bono-de-dotacion-colombia": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
@@ -264,7 +291,7 @@ const RELATED_ARTICLES: Record<string, string[]> = {
   "como-crear-ficha-tecnica-dotacion-por-cargo": ["como-estandarizar-dotaciones-por-cargo-y-area", "como-armar-pliego-dotacion-epp-licitacion-privada", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo"],
   "como-estandarizar-dotaciones-por-cargo-y-area": ["como-crear-ficha-tecnica-dotacion-por-cargo", "politica-interna-dotacion-reposicion-empresas-multisede", "como-planear-presupuesto-anual-dotaciones-empresariales", "tipos-de-tela-uniformes-de-trabajo"],
   "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-estandarizar-dotaciones-por-cargo-y-area"],
-  "dotacion-para-empresas-logistica-bodegas-por-cargo": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "entregas-escalonadas-dotacion-por-sede-y-turno", "como-crear-matriz-reposicion-epp-por-cargo-consumo"],
+  "dotacion-para-empresas-logistica-bodegas-por-cargo": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "entregas-escalonadas-dotacion-por-sede-y-turno", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "chaleco-reflectivo-cuando-se-exige"],
   "dotacion-personal-aseo-servicios-generales": ["dotacion-personal-mantenimiento-facility-management", "como-elegir-calzado-de-trabajo-comodo-jornadas-largas", LEY_DOTACION_SLUG],
   "dotacion-personal-mantenimiento-facility-management": ["dotacion-personal-aseo-servicios-generales", "como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "tipos-de-tela-uniformes-de-trabajo"],
   "getting-started": ["best-practices", "como-cotizar-dotaciones-empresariales-sin-errores", LEY_DOTACION_SLUG],
@@ -281,11 +308,11 @@ const RELATED_ARTICLES: Record<string, string[]> = {
   "botas-de-seguridad-para-mujer": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-elegir-calzado-de-trabajo-comodo-jornadas-largas", "cada-cuanto-renovar-uniformes-calzado-epp-empresa"],
   "protector-auditivo-guia-compra": ["gafas-de-seguridad-guia-compra", "casco-de-seguridad-guia-compra", "como-crear-matriz-reposicion-epp-por-cargo-consumo"],
   "gafas-de-seguridad-guia-compra": ["protector-auditivo-guia-compra", "casco-de-seguridad-guia-compra", "guantes-de-seguridad-guia-compra"],
-  "casco-de-seguridad-guia-compra": ["trabajo-en-alturas-guia-epp", "gafas-de-seguridad-guia-compra", "dotacion-para-brigada-de-emergencias"],
+  "casco-de-seguridad-guia-compra": ["trabajo-en-alturas-guia-epp", "gafas-de-seguridad-guia-compra", "dotacion-para-brigada-de-emergencias", "chaleco-reflectivo-cuando-se-exige"],
   "guantes-de-seguridad-guia-compra": ["como-crear-matriz-reposicion-epp-por-cargo-consumo", "gafas-de-seguridad-guia-compra", "casco-de-seguridad-guia-compra"],
   "trabajo-en-alturas-guia-epp": ["casco-de-seguridad-guia-compra", "guantes-de-seguridad-guia-compra", "dotacion-para-brigada-de-emergencias"],
   "como-crear-matriz-reposicion-epp-por-cargo-consumo": ["como-definir-stock-minimo-epp-dotacion-por-sede", "cada-cuanto-renovar-uniformes-calzado-epp-empresa", "guantes-de-seguridad-guia-compra"],
-  "dotacion-para-brigada-de-emergencias": ["casco-de-seguridad-guia-compra", "trabajo-en-alturas-guia-epp", "acta-entrega-dotacion-epp-empresa"],
+  "dotacion-para-brigada-de-emergencias": ["casco-de-seguridad-guia-compra", "trabajo-en-alturas-guia-epp", "acta-entrega-dotacion-epp-empresa", "chaleco-reflectivo-cuando-se-exige"],
   "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": ["como-crear-ficha-tecnica-dotacion-por-cargo", "como-consolidar-tallas-dotacion-por-sede-sin-errores", "control-calidad-dotaciones-empresariales-checklist-compras-sst", "tipos-de-tela-uniformes-de-trabajo"],
 };
 
