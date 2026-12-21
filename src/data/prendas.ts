@@ -102,7 +102,85 @@ export const prendas: Record<string, PrendaLandingData> = {
     ],
     quoteMessage: "Hola, quiero cotizar camisas de dotación para una empresa. Necesito información sobre referencias, tallas y cantidades.",
     serviceType: "Suministro de camisas de dotación en dril, oxford e índigo para empresas",
-    siblings: [],
+    siblings: [{ href: "/pantalones-de-dotacion/", label: "Pantalones y jeans de dotación" }],
+  },
+  "pantalones-de-dotacion": {
+    route: "pantalones-de-dotacion",
+    title: "Pantalones de Dotación en Medellín | Dril y Jean para Empresas",
+    description: "Pantalones de dotación para empresas: dril caqui y azul oscuro, jean para hombre y dama y pantalón EPM. Fabricación propia, sin pedido mínimo por producto.",
+    heading: "Pantalones y jeans de dotación para empresas en Medellín",
+    heroAlt: "Pantalones y jeans de dotación para empresas",
+    heroDescription: "Agencias Nacionales fabrica pantalones de dotación en dril y jean para equipos operativos, de campo y de servicios. Cotiza por referencia, talla y cantidad: las referencias de línea se entregan de inmediato según disponibilidad.",
+    heroImage: heroUniforme,
+    productNames: [
+      "Pantalón Dril Caqui",
+      "Pantalón Dril Azul Oscuro",
+      "Blue Jean Hombre",
+      "Blue Jean Dama",
+      "Pantalón EPM",
+    ],
+    statsLabel: "referencias de pantalones de dotación en dril, jean y EPM.",
+    usesEyebrow: "Dril o jean",
+    usesHeading: "Qué pantalón de dotación elegir para cada equipo",
+    usesIntro: "El pantalón de dotación se elige por la tela, el tipo de labor y la imagen que debe proyectar el cargo. Estas son las tres opciones del catálogo.",
+    extraLink: {
+      lead: "Si quieres comparar telas antes de cotizar, revisa la guía de",
+      anchor: "tipos de tela para uniformes de trabajo",
+      href: "/articulos-del-blog/tipos-de-tela-uniformes-de-trabajo/",
+    },
+    uses: [
+      {
+        title: "Dril caqui o azul oscuro: operación y uso diario",
+        text: "Pantalón en dril de corte clásico, en caqui o azul oscuro. Es la opción para dotaciones operativas y corporativas que necesitan resistencia y una apariencia sobria, y combina con las camisas de dril del mismo color.",
+      },
+      {
+        title: "Jean para hombre y para dama",
+        text: "Blue jean de corte clásico en versión hombre y dama. Es un pantalón de dotación versátil para trabajos donde se necesita resistencia y libertad de movimiento.",
+      },
+      {
+        title: "Pantalón EPM para contratistas",
+        text: "Pantalón vinotinto con bolsillos laterales y cinta reflectiva a la altura de la rodilla, para empresas contratistas. Se cotiza junto con la camisa y la pava del mismo uniforme.",
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Qué pantalón de dotación conviene más: dril o jean?",
+        answer: "Depende del cargo. El dril, en caqui o azul oscuro, da una imagen sobria y uniforme para equipos operativos y corporativos. El jean es versátil y resistente, y se usa donde importa la libertad de movimiento. Si tienes cargos distintos, puedes cotizar los dos en una sola solicitud.",
+      },
+      {
+        question: "¿Agencias Nacionales fabrica los pantalones de dotación?",
+        answer: "Sí. Agencias Nacionales fabrica sus uniformes de trabajo, incluidos los pantalones en dril, los jeans y los overoles de dotación.",
+      },
+      {
+        question: "¿Tienen jean de dotación para dama?",
+        answer: "Sí. El catálogo incluye Blue Jean Dama y Blue Jean Hombre, ambos de corte clásico. Las tallas disponibles se confirman por referencia en la cotización.",
+      },
+      {
+        question: "¿Se pueden marcar los pantalones con el logo de la empresa?",
+        answer: "Sí. Las prendas se pueden personalizar con bordado, sublimación, DTF o serigrafía según el diseño. Los pedidos personalizados tardan hasta 45 días calendario; el plazo exacto se confirma en la cotización.",
+      },
+      {
+        question: "¿Cuánto tarda la entrega de los pantalones?",
+        answer: "Las referencias de línea se entregan de inmediato según disponibilidad de tallas y colores. Los pedidos especiales, con confección o personalización, tardan hasta 45 días calendario.",
+      },
+      {
+        question: "¿Qué necesito para cotizar pantalones de dotación?",
+        answer: "La referencia (dril caqui, dril azul oscuro, jean o EPM), la cantidad y la talla de cada persona. Si también necesitas camisas o calzado, inclúyelos en la misma solicitud.",
+      },
+      COMMON_FAQ.minimo,
+      COMMON_FAQ.precios,
+      {
+        question: "¿Envían pantalones de dotación fuera de Medellín?",
+        answer: "Sí. Atendemos Medellín y el Valle de Aburrá y despachamos a otras ciudades de Colombia con una compra mínima de $500.000.",
+      },
+    ],
+    quoteMessage: "Hola, quiero cotizar pantalones de dotación (dril o jean) para una empresa. Necesito información sobre referencias, tallas y cantidades.",
+    serviceType: "Fabricación y suministro de pantalones de dotación en dril y jean para empresas",
+    siblings: [
+      { href: "/camisas-de-dotacion/", label: "Camisas de dotación" },
+      { href: "/calzado-de-dotacion/", label: "Calzado de dotación" },
+      { href: "/uniformes-epm/", label: "Uniformes EPM" },
+    ],
   },
   "uniformes-epm": {
     route: "uniformes-epm",

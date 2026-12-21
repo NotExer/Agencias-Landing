@@ -167,6 +167,13 @@ await checkEppLanding({
 });
 
 await checkEppLanding({
+  route: "pantalones-de-dotacion",
+  title: "Pantalones de Dotación en Medellín | Dril y Jean para Empresas",
+  heading: "Pantalones y jeans de dotación para empresas en Medellín",
+  area: "Medellín",
+});
+
+await checkEppLanding({
   route: "camisas-de-dotacion",
   title: "Camisas de Dotación en Medellín | Dril, Oxford e Índigo",
   heading: "Camisas de dotación para empresas en Medellín",
