@@ -253,7 +253,7 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
   "chaleco-reflectivo-cuando-se-exige": [product("Chaleco Reflectivo"), { label: "EPP para empresas en Colombia", href: "/epp-colombia/" }, { label: "Uniformes EPM con cinta reflectiva", href: "/uniformes-epm/" }],
   "fabricante-o-distribuidor-de-dotacion": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Elementos de protección personal", "epp")],
-  "tipos-de-tela-uniformes-de-trabajo": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, product("Blue Jean Hombre"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
+  "tipos-de-tela-uniformes-de-trabajo": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Pantalones y jeans de dotación", href: "/pantalones-de-dotacion/" },category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "dotacion-de-calzado-industrial": [product("Bota Inyectada p/p Ref: Gazella / 100% Libre de Metal"), product("Bota Workman Super Safety P/Seg + Plantilla en Acero"), { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }],
   "casco-de-seguridad-guia-compra": [product("Casco Dieléctrico"), product("Casco Ref. 1300E"), category("Elementos de protección personal", "epp")],
   "guantes-de-seguridad-guia-compra": [product("Guantes en Cuero Tipo Ingeniero"), product("Guantex Multiflex Steelpro"), category("Elementos de protección personal", "epp")],
