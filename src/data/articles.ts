@@ -151,6 +151,7 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "tipos-de-tela-uniformes-de-trabajo": "camisas",
   "fabricante-o-distribuidor-de-dotacion": "compras",
   "chaleco-reflectivo-cuando-se-exige": "epp",
+  "uniformes-medicos-quirurgicos-antifluidos-diferencias": "hospitalaria",
 };
 
 /**
@@ -158,6 +159,30 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
  * start of the paragraph the link goes after.
  */
 const ARTICLE_EXTRA_LINKS: Record<string, (ArticleCluster & { after: string })[]> = {
+  "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": [
+    {
+      after: "Uno de los errores más comunes es querer resolver toda la dotación clínica",
+      lead: "Si no tienes clara la diferencia entre cada prenda, revisa",
+      anchor: "uniformes médicos, quirúrgicos y antifluidos: cuál elegir por área",
+      href: "/articulos-del-blog/uniformes-medicos-quirurgicos-antifluidos-diferencias/",
+    },
+  ],
+  "tipos-de-tela-uniformes-de-trabajo": [
+    {
+      after: "La tela antifluido tiene un acabado",
+      lead: "Para elegir la prenda de cada área de salud, consulta",
+      anchor: "diferencias entre uniforme médico, quirúrgico y antifluido",
+      href: "/articulos-del-blog/uniformes-medicos-quirurgicos-antifluidos-diferencias/",
+    },
+  ],
+  "fabricante-o-distribuidor-de-dotacion": [
+    {
+      after: "Así, la empresa recibe uniformes, calzado y EPP con una sola cotización",
+      lead: "Si la compra es para personal de salud, revisa",
+      anchor: "qué uniforme médico o quirúrgico necesita cada área",
+      href: "/articulos-del-blog/uniformes-medicos-quirurgicos-antifluidos-diferencias/",
+    },
+  ],
   "dotacion-para-brigada-de-emergencias": [
     {
       after: "Este grupo permite reconocer a la brigada durante un ejercicio o una emergencia.",
@@ -251,6 +276,7 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
 };
 
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
+  "uniformes-medicos-quirurgicos-antifluidos-diferencias": [product("Conjunto Antifluido Licrado Cuello En V Larry Hombre"), product("Gorro Quirúrgico"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "chaleco-reflectivo-cuando-se-exige": [product("Chaleco Reflectivo"), { label: "EPP para empresas en Colombia", href: "/epp-colombia/" }, { label: "Uniformes EPM con cinta reflectiva", href: "/uniformes-epm/" }],
   "fabricante-o-distribuidor-de-dotacion": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Elementos de protección personal", "epp")],
   "tipos-de-tela-uniformes-de-trabajo": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Pantalones y jeans de dotación", href: "/pantalones-de-dotacion/" },category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
@@ -271,12 +297,13 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
 };
 
 const RELATED_ARTICLES: Record<string, string[]> = {
+  "uniformes-medicos-quirurgicos-antifluidos-diferencias": ["como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios", "tipos-de-tela-uniformes-de-trabajo", "ley-dotacion-colombia-quien-tiene-derecho-fechas-entrega", "como-crear-ficha-tecnica-dotacion-por-cargo"],
   "chaleco-reflectivo-cuando-se-exige": ["dotacion-para-empresas-logistica-bodegas-por-cargo", "dotacion-para-brigada-de-emergencias", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "casco-de-seguridad-guia-compra"],
   "fabricante-o-distribuidor-de-dotacion": ["como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo", "dotacion-de-calzado-industrial"],
   [LEY_DOTACION_SLUG]: [DOTACION_DICIEMBRE_SLUG, "bono-de-dotacion-colombia", "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
   "bono-de-dotacion-colombia": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "acta-entrega-dotacion-epp-empresa", "gestion-de-dotacion-empresa"],
   "gestion-de-dotacion-empresa": [LEY_DOTACION_SLUG, "acta-entrega-dotacion-epp-empresa", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "politica-interna-dotacion-reposicion-empresas-multisede"],
-  "tipos-de-tela-uniformes-de-trabajo": ["como-estandarizar-dotaciones-por-cargo-y-area", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios", "dotacion-personal-mantenimiento-facility-management"],
+  "tipos-de-tela-uniformes-de-trabajo": ["como-estandarizar-dotaciones-por-cargo-y-area", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios", "uniformes-medicos-quirurgicos-antifluidos-diferencias"],
   "dotacion-de-calzado-industrial": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "botas-de-seguridad-para-mujer", LEY_DOTACION_SLUG, "cada-cuanto-renovar-uniformes-calzado-epp-empresa"],
   [DOTACION_DICIEMBRE_SLUG]: [LEY_DOTACION_SLUG, "acta-entrega-dotacion-epp-empresa", "como-cotizar-dotaciones-empresariales-sin-errores"],
   "acta-entrega-dotacion-epp-empresa": [LEY_DOTACION_SLUG, DOTACION_DICIEMBRE_SLUG, "checklist-dotacion-nuevos-ingresos-empresa", "control-dotacion-contratistas-personal-temporal"],
@@ -313,7 +340,7 @@ const RELATED_ARTICLES: Record<string, string[]> = {
   "trabajo-en-alturas-guia-epp": ["casco-de-seguridad-guia-compra", "guantes-de-seguridad-guia-compra", "dotacion-para-brigada-de-emergencias"],
   "como-crear-matriz-reposicion-epp-por-cargo-consumo": ["como-definir-stock-minimo-epp-dotacion-por-sede", "cada-cuanto-renovar-uniformes-calzado-epp-empresa", "guantes-de-seguridad-guia-compra"],
   "dotacion-para-brigada-de-emergencias": ["casco-de-seguridad-guia-compra", "trabajo-en-alturas-guia-epp", "acta-entrega-dotacion-epp-empresa", "chaleco-reflectivo-cuando-se-exige"],
-  "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": ["como-crear-ficha-tecnica-dotacion-por-cargo", "como-consolidar-tallas-dotacion-por-sede-sin-errores", "control-calidad-dotaciones-empresariales-checklist-compras-sst", "tipos-de-tela-uniformes-de-trabajo"],
+  "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": ["uniformes-medicos-quirurgicos-antifluidos-diferencias", "como-crear-ficha-tecnica-dotacion-por-cargo", "control-calidad-dotaciones-empresariales-checklist-compras-sst", "tipos-de-tela-uniformes-de-trabajo"],
 };
 
 /**

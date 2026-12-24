@@ -392,6 +392,57 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Escribir por el formulario de contacto",
     },
   },
+  "uniformes-medicos-quirurgicos-antifluidos-diferencias": {
+    updatedISO: "2026-12-24",
+    updatedLabel: "24 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "Uniforme médico es toda la ropa de trabajo del personal de salud: conjuntos de blusa y pantalón, batas de laboratorio y ropa de consulta.",
+      "Uniforme quirúrgico (pijama quirúrgica o scrub) es el conjunto que se usa en salas de cirugía, partos, esterilización y otras áreas restringidas. No reemplaza la bata quirúrgica de barrera.",
+      "Antifluido es una tela con acabado que repele salpicaduras; con ella se hacen uniformes médicos y quirúrgicos. No es una barrera certificada contra riesgo biológico.",
+      "Agencias Nacionales fabrica conjuntos antifluidos, batas de laboratorio, gorros quirúrgicos y polainas, y los cotiza con despachos a todo Colombia.",
+    ],
+    faqs: [
+      {
+        question: "¿Cuál es la diferencia entre uniforme médico y uniforme quirúrgico?",
+        answer:
+          "Uniforme médico es la categoría general: toda la ropa de trabajo del personal de salud, como conjuntos, batas de laboratorio y ropa de consulta. El uniforme quirúrgico es un tipo de uniforme médico, un conjunto de blusa y pantalón que se usa en salas de cirugía, partos, esterilización y otras áreas restringidas, en el color que define la institución.",
+      },
+      {
+        question: "¿Un uniforme antifluido es lo mismo que un uniforme quirúrgico?",
+        answer:
+          "No. Antifluido es una propiedad de la tela: un acabado que hace que los líquidos resbalen. Quirúrgico es el uso de la prenda. Un conjunto puede ser antifluido y usarse como uniforme quirúrgico, o usarse en consulta, hospitalización o laboratorio.",
+      },
+      {
+        question: "¿El uniforme antifluido protege contra el riesgo biológico?",
+        answer:
+          "Repele salpicaduras, pero no es impermeable ni una barrera certificada. Cuando hay exposición a riesgo biológico, el área de SST define los elementos de protección personal que se suman, como batas desechables, delantales o guantes. El Decreto 1072 de 2015 (artículo 2.2.4.6.24) obliga al empleador a entregarlos sin costo para el trabajador.",
+      },
+      {
+        question: "¿El empleador debe entregar uniformes médicos como dotación?",
+        answer:
+          "Sí, si el trabajador gana hasta dos salarios mínimos y lleva más de tres meses en la empresa: el artículo 230 del Código Sustantivo del Trabajo obliga a entregar un par de zapatos y un vestido de labor cada cuatro meses. En salud, ese vestido de labor es el uniforme del cargo.",
+      },
+      {
+        question: "¿Se puede bordar el logo y el nombre en los uniformes antifluidos?",
+        answer:
+          "Sí. En Agencias Nacionales las prendas se personalizan con bordado, sublimación, DTF o serigrafía. Los pedidos personalizados tardan hasta 45 días calendario, según la prenda y la cantidad.",
+      },
+      {
+        question: "¿Dónde comprar uniformes médicos y antifluidos para una clínica en Colombia?",
+        answer:
+          "Agencias Nacionales fabrica conjuntos antifluidos para hombre y dama, batas de laboratorio, gorros quirúrgicos y polainas hospitalarias desde Envigado (Antioquia), con despachos a todo Colombia. No hay pedido mínimo por producto; para envíos, la compra mínima es de $500.000.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza los uniformes médicos de tu institución",
+      text: "Envíanos las áreas, el color de cada una, la cantidad por talla y si llevan logo o nombre bordado. Te cotizamos conjuntos antifluidos, batas, gorros y polainas en una sola orden.",
+      whatsappMessage: "Hola, quiero cotizar uniformes médicos antifluidos para mi institución.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/contacto/",
+      secondaryLabel: "Escribir por el formulario de contacto",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {
