@@ -1,5 +1,6 @@
 import type { ImageMetadata } from "astro";
 import heroUniforme from "../img/Categoria uniforme apple.png";
+import heroHospitalaria from "../img/Categoria hospitalaria apple.png";
 
 export interface PrendaLandingData {
   route: string;
@@ -180,6 +181,80 @@ export const prendas: Record<string, PrendaLandingData> = {
       { href: "/camisas-de-dotacion/", label: "Camisas de dotación" },
       { href: "/calzado-de-dotacion/", label: "Calzado de dotación" },
       { href: "/uniformes-epm/", label: "Uniformes EPM" },
+    ],
+  },
+  "batas-de-laboratorio": {
+    route: "batas-de-laboratorio",
+    title: "Batas de Laboratorio para Empresas | Manga Larga y Corta",
+    description: "Batas de laboratorio para empresas, clínicas y laboratorios: manga larga y manga corta, con bordado del logo. Fabricante en Envigado. Sin pedido mínimo por producto.",
+    heading: "Batas de laboratorio para empresas en Medellín y Colombia",
+    heroAlt: "Dotación hospitalaria y batas para personal de salud",
+    heroDescription: "Agencias Nacionales fabrica batas de laboratorio en manga larga y manga corta para laboratorios, clínicas y consultorios. Se cotizan por referencia, talla y cantidad, con el logo de tu empresa si lo necesitas.",
+    heroImage: heroHospitalaria,
+    productNames: [
+      "Bata de Laboratorio Hospitalaria Manga Larga",
+      "Bata de Laboratorio Hospitalaria Manga Corta",
+    ],
+    statsLabel: "de batas de laboratorio: manga larga y manga corta.",
+    usesEyebrow: "Manga larga o manga corta",
+    usesHeading: "Qué bata de laboratorio elegir para tu equipo",
+    usesIntro: "La primera decisión es el largo de la manga, y depende del área y del protocolo de tu institución. El responsable de seguridad y salud en el trabajo debe definir la protección que exige cada tarea.",
+    extraLink: {
+      lead: "Si también debes dotar personal asistencial, compara",
+      anchor: "uniformes médicos, quirúrgicos y antifluidos",
+      href: "/articulos-del-blog/uniformes-medicos-quirurgicos-antifluidos-diferencias/",
+    },
+    uses: [
+      {
+        title: "Manga larga: laboratorio y atención clínica",
+        text: "Cubre el brazo completo. Es la referencia para laboratorio, consulta y atención clínica cuando el protocolo del área pide manga larga.",
+      },
+      {
+        title: "Manga corta: jornadas más frescas",
+        text: "Deja el antebrazo libre y es más ligera. Sirve para áreas de laboratorio, clínica y atención donde el protocolo permite manga corta.",
+      },
+      {
+        title: "Las dos referencias en un mismo pedido",
+        text: "Si tienes cargos distintos, haz una lista por persona con manga, talla y cantidad. Puedes pedir ambas referencias en una sola cotización, sin pedido mínimo por producto.",
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Dónde comprar batas de laboratorio para empresas en Medellín?",
+        answer: "Agencias Nacionales fabrica batas de laboratorio y atiende empresas de Medellín y el Valle de Aburrá desde su sede en Envigado. Hay dos referencias, manga larga y manga corta, y se cotizan por WhatsApp o desde el formulario de contacto.",
+      },
+      {
+        question: "¿Se pueden bordar las batas con el logo de la empresa?",
+        answer: "Sí. Las prendas se pueden personalizar con bordado, sublimación, DTF o serigrafía según el diseño. Envía el logo con la solicitud para confirmar la técnica. Los pedidos personalizados tardan hasta 45 días calendario.",
+      },
+      {
+        question: "¿Qué diferencia hay entre la bata de manga larga y la de manga corta?",
+        answer: "La manga larga cubre el brazo completo y se usa en laboratorio, consulta y atención clínica. La manga corta es más fresca para jornadas largas. La elección depende del protocolo de cada área.",
+      },
+      {
+        question: "¿Qué tallas de bata de laboratorio manejan?",
+        answer: "Las tallas disponibles se confirman por referencia en la cotización. Envía la cantidad por talla, o pide ayuda si todavía no has medido al equipo.",
+      },
+      {
+        question: "¿Las batas de laboratorio son antifluido?",
+        answer: "Confirma la tela de cada referencia en la cotización antes de comprar. Si tu protocolo exige tela antifluido, indícalo en la solicitud: Agencias Nacionales también fabrica conjuntos antifluidos para personal de salud.",
+      },
+      {
+        question: "¿Cuánto tarda la entrega de las batas?",
+        answer: "Las referencias de línea se entregan de inmediato según disponibilidad. Los pedidos especiales, con confección o personalización, tardan hasta 45 días calendario.",
+      },
+      COMMON_FAQ.minimo,
+      COMMON_FAQ.precios,
+      {
+        question: "¿Envían batas de laboratorio a otras ciudades de Colombia?",
+        answer: "Sí. Despachamos a otras ciudades del país con una compra mínima de $500.000, sumando todos los productos del pedido.",
+      },
+    ],
+    quoteMessage: "Hola, quiero cotizar batas de laboratorio para una empresa. Necesito información sobre manga larga o corta, tallas y cantidades.",
+    serviceType: "Fabricación y suministro de batas de laboratorio para empresas",
+    siblings: [
+      { href: "/categoria/hospitalaria/", label: "Uniformes hospitalarios y antifluidos" },
+      { href: "/categoria/gorros-y-redecillas/", label: "Gorros y redecillas" },
     ],
   },
   "uniformes-epm": {

@@ -288,7 +288,7 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
   "trabajo-en-alturas-guia-epp": [product("Arnés H"), product("Silla de Suspensión"), category("Elementos de protección personal", "epp")],
   "dotacion-para-brigada-de-emergencias": [product("Chaleco Reflectivo"), product("Casco de Seguridad"), category("Elementos de protección personal", "epp")],
   "botas-de-seguridad-para-mujer": [product("Bota Workman Super Safety P/Seg + Plantilla en Acero"), category("Calzado de trabajo y seguridad", "calzado-de-trabajo")],
-  "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": [product("Conjunto Antifluido Cierre Frontal Dama"), product("Bata de Laboratorio Hospitalaria Manga Larga"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
+  "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": [product("Conjunto Antifluido Cierre Frontal Dama"), { label: "Batas de laboratorio", href: "/batas-de-laboratorio/" }, category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": [product("Bota Workman Food Industry Blanca"), category("Gorros y redecillas", "gorros-y-redecillas"), category("Uniformes de trabajo", "uniformes-de-trabajo")],
   "dotacion-para-empresas-logistica-bodegas-por-cargo": [product("Chaleco Reflectivo"), category("Calzado de trabajo y seguridad", "calzado-de-trabajo"), category("Uniformes de trabajo", "uniformes-de-trabajo")],
   "dotacion-personal-aseo-servicios-generales": [product("Guantes en Caucho Calibre 25"), { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Uniformes de trabajo", "uniformes-de-trabajo")],
