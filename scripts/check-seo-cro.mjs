@@ -174,6 +174,13 @@ await checkEppLanding({
 });
 
 await checkEppLanding({
+  route: "batas-de-laboratorio",
+  title: "Batas de Laboratorio para Empresas | Manga Larga y Corta",
+  heading: "Batas de laboratorio para empresas en Medellín y Colombia",
+  area: "Medellín",
+});
+
+await checkEppLanding({
   route: "camisas-de-dotacion",
   title: "Camisas de Dotación en Medellín | Dril, Oxford e Índigo",
   heading: "Camisas de dotación para empresas en Medellín",

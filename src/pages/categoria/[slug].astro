@@ -109,6 +109,11 @@ const breadcrumbLd = {
           Mira también nuestras <a href="/camisas-de-dotacion/" class="font-semibold text-blue-600 underline hover:text-blue-700">camisas de dotación</a> y los <a href="/pantalones-de-dotacion/" class="font-semibold text-blue-600 underline hover:text-blue-700">pantalones y jeans de dotación</a>.
         </p>
       )}
+      {label === "Hospitalaria" && (
+        <p class="mt-2 max-w-3xl text-m leading-relaxed text-gray-600">
+          ¿Buscas batas? Compara las <a href="/batas-de-laboratorio/" class="font-semibold text-blue-600 underline hover:text-blue-700">batas de laboratorio de manga larga y manga corta</a>.
+        </p>
+      )}
       <div class="mt-5 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
         <a
           href={waHref(`Hola, quiero cotizar ${label.toLowerCase()} para mi empresa.`)}
