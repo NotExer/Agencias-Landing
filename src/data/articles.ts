@@ -105,6 +105,11 @@ const CLUSTERS = {
     anchor: "uniformes antifluidos y ropa hospitalaria",
     href: "/categoria/hospitalaria/",
   },
+  gorros: {
+    lead: "Puedes ver las referencias y agregarlas a tu cotización en",
+    anchor: "gorros y redecillas para manipulación de alimentos",
+    href: "/categoria/gorros-y-redecillas/",
+  },
 } satisfies Record<string, ArticleCluster>;
 
 const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
@@ -152,6 +157,7 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
   "fabricante-o-distribuidor-de-dotacion": "compras",
   "chaleco-reflectivo-cuando-se-exige": "epp",
   "uniformes-medicos-quirurgicos-antifluidos-diferencias": "hospitalaria",
+  "gorros-y-redecillas-para-alimentos": "gorros",
 };
 
 /**
@@ -159,6 +165,50 @@ const ARTICLE_CLUSTER: Record<string, keyof typeof CLUSTERS> = {
  * start of the paragraph the link goes after.
  */
 const ARTICLE_EXTRA_LINKS: Record<string, (ArticleCluster & { after: string })[]> = {
+  "gorros-y-redecillas-para-alimentos": [
+    {
+      after: "Sí. El artículo 14 de la Resolución 2674",
+      lead: "El texto completo está en la",
+      anchor: "Resolución 2674 de 2013 publicada por el Invima",
+      href: "https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_2674_2013.htm",
+    },
+    {
+      after: "Los restaurantes también están incluidos",
+      lead: "Para definir el resto de la ropa y el calzado, consulta la guía de",
+      anchor: "dotación para empresas de alimentos",
+      href: "/articulos-del-blog/dotacion-para-empresas-de-alimentos-uniformes-calzado-epp/",
+    },
+    {
+      after: "Agencias Nacionales vende gorros y redecillas",
+      lead: "Envía cantidades y referencias por el",
+      anchor: "formulario de contacto",
+      href: "/contacto/",
+    },
+  ],
+  "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": [
+    {
+      after: "La dotación para alimentos no se limita a uniforme y calzado.",
+      lead: "Para cubrir el cabello del personal, revisa",
+      anchor: "qué gorro o redecilla usar para manipular alimentos y qué exige la norma",
+      href: "/articulos-del-blog/gorros-y-redecillas-para-alimentos/",
+    },
+  ],
+  "dotacion-personal-aseo-servicios-generales": [
+    {
+      after: "Una buena práctica es no definir la dotación solo por cargo",
+      lead: "Si parte del equipo trabaja en cocinas o plantas de alimentos, consulta",
+      anchor: "gorros y redecillas para alimentos: cuál elegir por área",
+      href: "/articulos-del-blog/gorros-y-redecillas-para-alimentos/",
+    },
+  ],
+  "como-crear-ficha-tecnica-dotacion-por-cargo": [
+    {
+      after: "Por ejemplo, una empresa puede necesitar una ficha distinta",
+      lead: "Si el cargo manipula alimentos, incluye el",
+      anchor: "gorro o la redecilla que pide la Resolución 2674 de 2013",
+      href: "/articulos-del-blog/gorros-y-redecillas-para-alimentos/",
+    },
+  ],
   "como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios": [
     {
       after: "Uno de los errores más comunes es querer resolver toda la dotación clínica",
@@ -273,9 +323,14 @@ const CLUSTER_PRODUCT_LINKS: Record<keyof typeof CLUSTERS, ArticleLink[]> = {
     category("Uniformes hospitalarios y antifluidos", "hospitalaria"),
     category("Gorros y redecillas", "gorros-y-redecillas"),
   ],
+  gorros: [
+    category("Gorros y redecillas", "gorros-y-redecillas"),
+    category("Uniformes de trabajo", "uniformes-de-trabajo"),
+  ],
 };
 
 const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
+  "gorros-y-redecillas-para-alimentos": [product("Gorro Redondo en Dacrón Ref. 13"), product("Redecilla Velillo Cristal Blanca Ref. 03"), category("Gorros y redecillas", "gorros-y-redecillas")],
   "uniformes-medicos-quirurgicos-antifluidos-diferencias": [product("Conjunto Antifluido Licrado Cuello En V Larry Hombre"), product("Gorro Quirúrgico"), category("Uniformes hospitalarios y antifluidos", "hospitalaria")],
   "chaleco-reflectivo-cuando-se-exige": [product("Chaleco Reflectivo"), { label: "EPP para empresas en Colombia", href: "/epp-colombia/" }, { label: "Uniformes EPM con cinta reflectiva", href: "/uniformes-epm/" }],
   "fabricante-o-distribuidor-de-dotacion": [{ label: "Camisas de dotación", href: "/camisas-de-dotacion/" }, { label: "Calzado de dotación", href: "/calzado-de-dotacion/" }, category("Elementos de protección personal", "epp")],
@@ -297,6 +352,7 @@ const ARTICLE_PRODUCT_LINKS: Record<string, ArticleLink[]> = {
 };
 
 const RELATED_ARTICLES: Record<string, string[]> = {
+  "gorros-y-redecillas-para-alimentos": ["dotacion-para-empresas-de-alimentos-uniformes-calzado-epp", "como-crear-ficha-tecnica-dotacion-por-cargo", "dotacion-personal-aseo-servicios-generales", "uniformes-medicos-quirurgicos-antifluidos-diferencias"],
   "uniformes-medicos-quirurgicos-antifluidos-diferencias": ["como-elegir-dotacion-hospitalaria-antifluido-clinicas-laboratorios", "tipos-de-tela-uniformes-de-trabajo", "ley-dotacion-colombia-quien-tiene-derecho-fechas-entrega", "como-crear-ficha-tecnica-dotacion-por-cargo"],
   "chaleco-reflectivo-cuando-se-exige": ["dotacion-para-empresas-logistica-bodegas-por-cargo", "dotacion-para-brigada-de-emergencias", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "casco-de-seguridad-guia-compra"],
   "fabricante-o-distribuidor-de-dotacion": ["como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo", "dotacion-de-calzado-industrial"],
@@ -317,9 +373,9 @@ const RELATED_ARTICLES: Record<string, string[]> = {
   "como-armar-pliego-dotacion-epp-licitacion-privada": ["como-crear-ficha-tecnica-dotacion-por-cargo", "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores", "fabricante-o-distribuidor-de-dotacion"],
   "como-crear-ficha-tecnica-dotacion-por-cargo": ["como-estandarizar-dotaciones-por-cargo-y-area", "como-armar-pliego-dotacion-epp-licitacion-privada", "como-cotizar-dotaciones-empresariales-sin-errores", "tipos-de-tela-uniformes-de-trabajo"],
   "como-estandarizar-dotaciones-por-cargo-y-area": ["como-crear-ficha-tecnica-dotacion-por-cargo", "politica-interna-dotacion-reposicion-empresas-multisede", "como-planear-presupuesto-anual-dotaciones-empresariales", "tipos-de-tela-uniformes-de-trabajo"],
-  "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-estandarizar-dotaciones-por-cargo-y-area"],
+  "dotacion-para-empresas-de-alimentos-uniformes-calzado-epp": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-ficha-tecnica-dotacion-por-cargo", "como-estandarizar-dotaciones-por-cargo-y-area", "gorros-y-redecillas-para-alimentos"],
   "dotacion-para-empresas-logistica-bodegas-por-cargo": ["como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "entregas-escalonadas-dotacion-por-sede-y-turno", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "chaleco-reflectivo-cuando-se-exige"],
-  "dotacion-personal-aseo-servicios-generales": ["dotacion-personal-mantenimiento-facility-management", "como-elegir-calzado-de-trabajo-comodo-jornadas-largas", LEY_DOTACION_SLUG],
+  "dotacion-personal-aseo-servicios-generales": ["dotacion-personal-mantenimiento-facility-management", "como-elegir-calzado-de-trabajo-comodo-jornadas-largas", LEY_DOTACION_SLUG, "gorros-y-redecillas-para-alimentos"],
   "dotacion-personal-mantenimiento-facility-management": ["dotacion-personal-aseo-servicios-generales", "como-elegir-calzado-de-trabajo-segun-riesgo-operacion", "como-crear-matriz-reposicion-epp-por-cargo-consumo", "tipos-de-tela-uniformes-de-trabajo"],
   "getting-started": ["best-practices", "como-cotizar-dotaciones-empresariales-sin-errores", LEY_DOTACION_SLUG],
   "best-practices": ["getting-started", "como-evaluar-proveedores-dotaciones-empresariales-colombia", "como-cotizar-dotaciones-empresariales-sin-errores"],
