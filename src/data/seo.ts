@@ -37,6 +37,10 @@ export const SEO_METADATA: Record<string, { title?: string; description?: string
     "title": "Chaleco reflectivo: cuándo se exige y cómo elegirlo",
     "description": "Cuándo es obligatorio el chaleco reflectivo en Colombia (trabajo y moto), qué clase de alta visibilidad pedir y qué revisar antes de comprarlo para la dotación."
   },
+  "/articulos-del-blog/gorros-y-redecillas-para-alimentos/": {
+    "title": "Gorros y redecillas para alimentos: qué exige la norma",
+    "description": "Gorro, cofia o redecilla para manipular alimentos: qué exige la Resolución 2674 de 2013, diferencias por material y cuál elegir por área."
+  },
   "/articulos-del-blog/uniformes-medicos-quirurgicos-antifluidos-diferencias/": {
     "title": "Uniformes médicos y quirúrgicos: diferencias y cuál elegir",
     "description": "Uniforme médico, quirúrgico y antifluido: qué es cada uno, cuándo se usa, cuál elegir por área de salud y qué revisar antes de cotizar la dotación."

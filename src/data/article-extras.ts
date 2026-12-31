@@ -443,6 +443,57 @@ export const ARTICLE_EXTRAS: Record<string, ArticleExtras> = {
       secondaryLabel: "Escribir por el formulario de contacto",
     },
   },
+  "gorros-y-redecillas-para-alimentos": {
+    updatedISO: "2026-12-31",
+    updatedLabel: "31 dic 2026",
+    summaryHeading: "Respuesta corta",
+    summary: [
+      "La Resolución 2674 de 2013 (artículo 14) exige llevar el cabello recogido y cubierto totalmente con malla, gorro u otro medio efectivo. No impone material ni modelo.",
+      "Redecilla de velillo o tul: ligera, para cabello corto y puestos con calor. Gorro en dacrón: tela más cerrada. Modelos largos, tipo capucha: cubren también el cuello.",
+      "Con barba, bigote o patillas hace falta una cubierta adicional. Los visitantes también deben cubrirse.",
+      "Agencias Nacionales cotiza 14 referencias de gorros y redecillas para plantas de alimentos, cocinas y restaurantes, con despachos a todo Colombia.",
+    ],
+    faqs: [
+      {
+        question: "¿Es obligatorio usar gorro para manipular alimentos en Colombia?",
+        answer:
+          "Sí. La Resolución 2674 de 2013, artículo 14, numeral 5, exige mantener el cabello recogido y cubierto totalmente mediante malla, gorro u otro medio efectivo. No obliga a un material ni a un modelo: lo que importa es que el cabello quede totalmente cubierto.",
+      },
+      {
+        question: "¿Qué es mejor para manipular alimentos, gorro o redecilla?",
+        answer:
+          "Las dos opciones son válidas si cubren todo el cabello. La redecilla de velillo o tul es más ligera y sirve para puestos con calor; el gorro en dacrón da una cobertura de tela más cerrada; y los modelos largos, tipo capucha, cubren también el cuello y convienen con cabello largo o producto expuesto.",
+      },
+      {
+        question: "¿Qué es una redecilla de velillo?",
+        answer:
+          "Es una redecilla hecha en velillo, una tela muy delgada y translúcida que pesa poco y deja ver si el cabello está bien recogido. Agencias Nacionales la ofrece en blanco y negro, en versión corta y en versión larga tipo capucha.",
+      },
+      {
+        question: "¿Quien tiene barba necesita algo más que el gorro?",
+        answer:
+          "Sí. El mismo numeral de la Resolución 2674 de 2013 pide usar cubierta para la barba, el bigote o las patillas. El gorro no la reemplaza.",
+      },
+      {
+        question: "¿Los visitantes de una planta de alimentos también deben cubrirse el cabello?",
+        answer:
+          "Sí. El artículo 14, numeral 14, pide que los visitantes cumplan todas las prácticas de higiene y usen la vestimenta y dotación adecuada, que debe suministrar la empresa.",
+      },
+      {
+        question: "¿Dónde comprar gorros y redecillas para manipulación de alimentos en Colombia?",
+        answer:
+          "Agencias Nacionales, con sede en Envigado (Antioquia), cotiza 14 referencias de gorros y redecillas en dacrón, velillo, tul, lycra y franela, con despachos a todo Colombia. No hay pedido mínimo por producto; para envíos, la compra mínima es de $500.000 sumando todo el pedido.",
+      },
+    ],
+    cta: {
+      heading: "Cotiza los gorros y redecillas de tu equipo",
+      text: "Envíanos cuántas personas manipulan alimentos, las áreas y las referencias que te interesan. Te cotizamos gorros y redecillas junto con los uniformes, los delantales y el calzado en una sola orden.",
+      whatsappMessage: "Hola, quiero cotizar gorros y redecillas para manipulación de alimentos.",
+      label: "Cotizar por WhatsApp",
+      secondaryHref: "/contacto/",
+      secondaryLabel: "Escribir por el formulario de contacto",
+    },
+  },
 };
 
 export function getArticleExtras(slug: string): ArticleExtras | undefined {
